@@ -7,9 +7,9 @@ Download the content from the repisotory and open jor1k.html in your browser. Cu
 * Firefox 17
 * Opera 12
 * Google Chrome 23 (if running locally you have to run the browser with the command --disable-web-security)
-* Safari 5: Boots but hangs after the unpacking of initramfs (no Uint8ClampedArray support)
 * Safari under iOS: works but no keyboard input
-* Internet Explorer: not working at this time
+* Safari 5: Boots but hangs after the unpacking of initramfs (no Uint8ClampedArray support)
+* Internet Explorer: not working
 
 ### Hardware Specifications of Emulated hardware:
 
