@@ -5,6 +5,7 @@ jor1k is an  OR1K emulator written in JavaScrip running Linux. It runs in common
 ### Installation instruction
 Download the content from the repisotory and open jor1k.html in your browser. Currently the program is tested under following browsers
 * Firefox 17
+* Opera 12
 * Google Chrome 23 (if running locally you have to run the browser with the command --disable-web-security)
 * Safari 5: Boots but hangs after the unpacking of initramfs (no Uint8ClampedArray support)
 * Safari under iOS: works but no keyboard input
