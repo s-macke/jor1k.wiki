@@ -34,14 +34,30 @@ Download the content from the repisotory and open jor1k.html in your browser. Cu
 The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory accesses are treated in a special way.
 
 ### unsigned and signed variables
-Javascript normally does have predefined types. To cast to unsigned and signed values one can use the "number>>>0" and "number>>0" modifier, which does only change the type of the number.
+Javascript normally does have predefined types. To cast to unsigned and signed values one can use the "number>>>0" and "number>>0" modifier, which does only change the type of "number".
 
 ### Sign extend
-Sometimes a few number must be sign extended. This is done efficiently by the command (number<<x)>>y, where x and y are appropriate numbers.
+Sometimes a few number must be sign extended. This is done efficiently by the command "(number<<x)>>x", where x is an appropriate shift value. To sign extend an 8 bit value to a 32 bit value the command is "(number<<24)>>24".
+
+## Instruction MMU
+Most of the time the whole instruction fetch is done very efficiently with the command
+`
+if (!((oldpc^this.pc)&0xFFFFE000))
+{
+	oldpc = this.pc;
+	ins = uint32mem[(this.instlb^oldpc)>>>2];
+}
+else
+...
+`
+The important trick is first to check if the current page is still valid and if this is the case just to xor the program counter. This can fail if the tlb of this page is changed while being on the same page.
+
 
 ### Hardware TLB Refill Hack
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
 the Linux kernel.
+
+
 
 ## Future plans
 * separating and cleanup code 
