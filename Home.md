@@ -1,6 +1,6 @@
 # jor1k
 
-jor1k is an  OR1K emulator written in javascript running linux. It runs in common browsers as Firefox, Chrome or Safari. 
+jor1k is an  OR1K emulator written in JavaScrip running Linux. It runs in common web browser.
 
 ### Installation instruction
 Download the content from the repisotory and open jor1k.html in your browser. Currently the program is tested under following browsers
