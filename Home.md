@@ -33,6 +33,7 @@ this makes it dependent on the Linux kernel as it needs the pointer to the inter
 the Linux kernel.
 
 ### Future plans
+* separating and cleanup code 
 * Include ATA emulation to simulate a drive, to have more space for programs which will be loaded on demand from the web server
 * Add scripts in the repository to create this drive image.
 * Running a C64 Emulator on the machine with the game Zork.
