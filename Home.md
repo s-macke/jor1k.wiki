@@ -36,6 +36,9 @@ The machine is big endian machine, but the typed array from Javascript work with
 ### unsigned and signed variables
 Javascript normally does have predefined types. To cast to unsigned and signed values one can use the "number>>>0" and "number>>0" modifier, which does only change the type of the number.
 
+### Sign extend
+Sometimes a few number must be sign extended. This is done efficiently by the command (number<<x)>>y, where x and y are appropriate numbers.
+
 ### Hardware TLB Refill Hack
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
 the Linux kernel.
