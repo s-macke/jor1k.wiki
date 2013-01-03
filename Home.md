@@ -33,6 +33,9 @@ Download the content from the repisotory and open jor1k.html in your browser. Cu
 ### Big vs. Little Endian
 The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory accesses are treated in a special way.
 
+### unsigned and signed variables
+Javascript normally does have predefined types. To cast to unsigned and signed values one can use the "number>>>0" and "number>>0" modifier, which does only change the type of the number.
+
 ### Hardware TLB Refill Hack
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
 the Linux kernel.
