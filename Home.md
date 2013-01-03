@@ -71,5 +71,5 @@ Then I have the emulation chain x86 -> JavaScript -> or1k -> MOS6502 -> Z-Machin
 
 
 ### Developer
-Sebastian Macke [simulationcorner.net](simulationcorner.net)
+Sebastian Macke [simulationcorner.net](http://www.simulationcorner.net)
 
