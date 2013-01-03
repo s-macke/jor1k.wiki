@@ -2,7 +2,7 @@
 
 jor1k is an  OR1K emulator written in JavaScrip running Linux. It runs in common web browser.
 
-### Installation instruction
+## Installation instruction
 Download the content from the repisotory and open jor1k.html in your browser. Currently the program is tested under following browsers
 * Firefox 17
 * Opera 12
@@ -11,7 +11,7 @@ Download the content from the repisotory and open jor1k.html in your browser. Cu
 * Safari 5: Boots but hangs after the unpacking of initramfs (no Uint8ClampedArray support)
 * Internet Explorer: not working
 
-### Hardware Specifications of Emulated hardware:
+## Hardware Specifications of Emulated hardware:
 
 * 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ( [or1k specification](http://opencores.org/or1k/Main_Page) )
 * 32 MB Ram
@@ -27,12 +27,15 @@ Download the content from the repisotory and open jor1k.html in your browser. Cu
 * 0x91000000 - 0x91001000		opencore VGA/LCD 2.0 core frame buffer (320x200 32bpp)
 * 0x92000000 - 0x92001000		Ethernet MAC controller (not working, just for compatibility)
 
+
+## Optimizations
+
+### The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory accesses are treated in a special way.
 ### Hardware TLB Refill Hack
-To increase the speed of the simulation the TLB Refill is done in Javascript. Unfortunately 
-this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
+The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
 the Linux kernel.
 
-### Future plans
+## Future plans
 * separating and cleanup code 
 * Include ATA emulation to simulate a drive, to have more space for programs which will be loaded on demand from the web server
 * Add scripts in the repository to create this drive image.
