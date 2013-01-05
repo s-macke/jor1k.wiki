@@ -1,6 +1,6 @@
 # jor1k
 
-jor1k is a OpenRISC 1000 emulator written in JavaScript running Linux. It runs in almost any modern web browser.
+jor1k is a OpenRISC 1000 emulator written in JavaScript running Linux. It runs in almost any modern web browser. Have a try and see if it runs in your browser by opening the [demo][project demo].
 
 ## Contents 
 
@@ -16,3 +16,5 @@ Sebastian Macke [simulationcorner.net](http://www.simulationcorner.net)
 
 ### Contributors
 Gerard Braad [gbraad.nl](http://gbraad.nl)
+
+[project demo]: http://s-macke.github.com/jor1k/
