@@ -7,6 +7,7 @@ jor1k is an  OR1K emulator written in JavaScrip running Linux. It runs in common
  * [[Usage instructions]]
  * [[Technical details]]
  * [[Build instructions]]
+ * [[Contributing]]
 
 ## Future plans
  * separating and cleanup code 
