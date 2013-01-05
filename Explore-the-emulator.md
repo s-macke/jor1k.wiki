@@ -4,7 +4,7 @@ First wait until the operating system finished booting. Then press `enter`.
 
 Information about the running system can be retrieved from the `/proc` filesystem.
 
-     # cat /proc/cpuinfo`
+     # cat /proc/cpuinfo
 
 shows the details about the cpu.
 
