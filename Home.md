@@ -1,6 +1,6 @@
 # jor1k
 
-jor1k is an  OR1K emulator written in JavaScrip running Linux. It runs in common web browser.
+jor1k is a OpenRISC 1000 emulator written in JavaScript running Linux. It runs in almost any modern web browser.
 
 ## Contents 
 
