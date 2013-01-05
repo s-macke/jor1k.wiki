@@ -10,12 +10,12 @@ Currently there is no need to build the sources, but in future versions they wil
 
 ## Installation
 
-You need to have access to a recent version of node.js and npm. Installation instructions for this can be found at [HowToNode.org - Introduction to npm](http://howtonode.org/introduction-to-npm). After you have installed these components, perform:
+You need to have access to a recent version of `node.js` and `npm`. Installation instructions for this can be found at [HowToNode.org - Introduction to npm](http://howtonode.org/introduction-to-npm). After you have installed these components, perform:
 
     $ npm install
 
-from the root of the repository. This will install all necessary components as described in the 'package.json'. After this you can perform the main build task using the command:
+from the root of the repository. This will install all necessary components as described in the `package.json`. After this you can perform the main build task using the command:
 
     $ grunt
 
-which starts a 'jshint'.
+which starts a `jshint`.
