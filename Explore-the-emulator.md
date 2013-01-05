@@ -2,17 +2,21 @@ First wait until the operating system finished booting. Then press `enter`.
 
 ## Get information about the system
 
+To know what you are running, type the following command
+
+    # uname -a
+
 Information about the running system can be retrieved from the `/proc` filesystem.
 
-     # cat /proc/cpuinfo
+    # cat /proc/cpuinfo
 
 shows the details about the cpu.
 
-     # cat /proc/meminfo
+    # cat /proc/meminfo
 
 shows the details about the memory.
 
-     # top
+    # top
 
 shows all running processes. Stop this program by pressing `q`.
 
@@ -21,7 +25,7 @@ shows all running processes. Stop this program by pressing `q`.
 
 First try to find out the details about the framebuffer by the software `fbset`. There is a graphic demo demo available called `fbinfo`. Close the program by pressing `CTRL+c`. You can fill the buffer manually with random data by executing
 
-     # dd if=/dev/urandom of=/dev/fb0
+    # dd if=/dev/urandom of=/dev/fb0
 
 ## Play games
 
