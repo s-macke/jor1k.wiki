@@ -2,7 +2,7 @@
 
 ## Hardware Specifications of Emulated hardware:
 
-* 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ( [or1k specification](http://opencores.org/or1k/Main_Page) )
+* 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ([OR1K specification](http://opencores.org/or1k/Main_Page))
 * 32 MB Ram
 * UART 16550
 * ocfb Framebuffer 320x240 32bpp
