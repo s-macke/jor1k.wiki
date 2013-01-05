@@ -2,11 +2,11 @@ First wait until the operating system finished booting. Then press `enter`.
 
 ## Get information about the system
 
-To know what you are running, type the following command
+To know what you are running, type the following command:
 
     # uname -a
 
-Information about the running system can be retrieved from the `/proc` filesystem.
+More detailed information can be retrieved from the `/proc` filesystem.
 
     # cat /proc/cpuinfo
 
