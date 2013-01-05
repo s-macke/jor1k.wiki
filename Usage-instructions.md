@@ -1,6 +1,6 @@
 # Usage instructions
 
-Download the content from the repisotory and open index.html in your browser. Currently the program is tested under following browsers:
+Download the content from the repository and open index.html in your browser. Currently the program is tested under following browsers:
 
  * Firefox 17
  * Opera 12
