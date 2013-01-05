@@ -56,4 +56,4 @@ By executing `bc -l` you can open a calculator.
 
 ## Destroy the system
 
-Ever wanted to see what happens if you execute `rm / -r -f`. Try it from the emulator. It's safe.
+Ever wanted to see what happens if you execute `rm -rf / `. Try it in the emulator. It's safe. Note there are some built in bash commands still working like `echo` or `echo`, `pwd` or `set`.
