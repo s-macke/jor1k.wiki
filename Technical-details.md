@@ -2,7 +2,7 @@
 
 ## Hardware Specifications of Emulated hardware:
 
-* 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ([OR1K specification](http://opencores.org/or1k/Main_Page))
+* 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ([OR1K Specification][or1k specification])
 * 32 MB Ram
 * UART 16550
 * ocfb Framebuffer 320x240 32bpp
@@ -39,7 +39,8 @@ Most of the time the whole instruction fetch is done very efficiently with the c
 
 The important trick is first to check if the current page is still valid and if this is the case just to xor the program counter. This can fail if the tlb of this page is changed while being on the same page.
 
-
 ### Hardware TLB Refill Hack
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
 the Linux kernel.
+
+[or1k specification]: http://opencores.org/or1k/Main_Page
