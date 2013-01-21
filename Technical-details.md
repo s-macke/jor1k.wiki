@@ -22,8 +22,11 @@
 ### Big vs. Little Endian
 The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory accesses are treated in a special way.
 
-### unsigned and signed variables
+### Transform between unsigned and signed integers
 Javascript normally does have predefined types. To cast to unsigned and signed values one can use the `(number >>> 0)` and `(number >> 0)` modifier, which does only change the type of "number".
+
+### Speed of unsigned vs. signed variables
+In Javascript every number is supposed to be a double precision floating point number. However the Javascript compiler optimize the code and try to figure out if an integer is also appropriate. Unfortunately the support of fast unsigned integers is still missing in all compilers. So they are transformed into doubles. The code is optimized to prevent as much unsigned int arithmetic as possible.
 
 ### Sign extend
 Sometimes a few number must be sign extended. This is done efficiently by the command `(number << x) >> x`, where x is an appropriate shift value. To sign extend an 8 bit value to a 32 bit value the command is `((number << 24) >> 24)`.
