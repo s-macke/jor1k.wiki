@@ -32,7 +32,7 @@ In Javascript every number is supposed to be a double precision floating point n
 Sometimes a few number must be sign extended. This is done efficiently by the command `(number << x) >> x`, where x is an appropriate shift value. To sign extend an 8 bit value to a 32 bit value the command is `((number << 24) >> 24)`.
 
 ### Neglecting Flags
-The Carry Flag and Overflag Flag are not used by the gcc compiler. So they are mostly ignored in this emulation. The code to support these flags can be uncommented for better compatibility but lowered speed.
+The Carry Flag and Overflow Flag are not used by the gcc compiler. So they are mostly ignored in this emulation. The code to support these flags can be uncommented for better compatibility but lowered speed.
 
 ### Instruction MMU
 Most of the time the whole instruction fetch is done very efficiently with the command
