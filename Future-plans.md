@@ -1,4 +1,5 @@
- * Include ATA emulation to simulate a drive, to have more space for programs which will be loaded on demand from the web server
+ * Enlarge Framebuffer to the same size of the Terminal and add a switch button.
+ * Adding stats-screen.
  * Add scripts in the repository to create the ramdisk and drive image.
  * Running a C64 Emulator on the machine with the game Zork.
     (emulation chain x86 → JavaScript → or1k → MOS6502 → Z-Machine)
