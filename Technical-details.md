@@ -6,6 +6,7 @@
 * 32 MB Ram
 * UART 16550
 * ocfb Framebuffer 320x240 32bpp
+* ATA connected to a hard drive
 * Linux Terminal Emulator
 * 5 MB image running Linux 3.1 and busybox 1.19 (and much more)
     
