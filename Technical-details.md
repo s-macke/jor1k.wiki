@@ -15,6 +15,7 @@
     0x90000000 - 0x90000006    UART 16550 connected to the terminal and keyboard
     0x91000000 - 0x91001000    opencore VGA/LCD 2.0 core frame buffer (320x200 32bpp)
     0x92000000 - 0x92001000    Ethernet MAC controller (not working, just for compatibility)
+    0x9e000000 - 0x9e001000    ATA controller simulating a 8MB empty hard disk
 
 
 ## Optimizations
