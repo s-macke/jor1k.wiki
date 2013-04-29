@@ -18,8 +18,17 @@
     0x92000000 - 0x92001000    Ethernet MAC controller (not working, just for compatibility)
     0x9e000000 - 0x9e001000    ATA controller simulating a 8MB empty hard disk
 
+### Compatibility
+Currently the program is tested under following browsers
+ * Firefox 17
+ * Opera 12
+ * Google Chrome 23 (if running locally you have to run the browser with the command --disable-web-security)
+ * Safari under iOS: works but no keyboard input
+ * Safari 5: no framebuffer
+ * Internet Explorer 10: no framebuffer
 
-## Optimizations
+
+## Javascript Optimizations
 
 ### Big vs. Little Endian
 The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory accesses are treated in a special way.
