@@ -18,7 +18,7 @@
     0x92000000 - 0x92001000    Ethernet MAC controller (not working, just for compatibility)
     0x9e000000 - 0x9e001000    ATA controller simulating a 8MB empty hard disk
 
-### Compatibility
+## Compatibility
 Currently the program is tested under following browsers
  * Firefox 17
  * Opera 12
