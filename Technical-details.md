@@ -25,7 +25,7 @@ Currently the program is tested under following browsers
  * Google Chrome 23 (if running locally you have to run the browser with the command --disable-web-security)
  * Safari under iOS: works but no keyboard input
  * Safari 5: no framebuffer
- * Internet Explorer 10: no framebuffer
+ * Internet Explorer 10: no framebuffer (fun fact: it has the best simulation speed of all browsers)
 
 
 ## Javascript Optimizations
