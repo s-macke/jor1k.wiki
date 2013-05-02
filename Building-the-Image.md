@@ -17,6 +17,8 @@
    `		reg = <0x91000000 0x400000>;  `  
    `		interrupts = <8>;  `  
    `	};  `  
+
+1. Some programs contributed to the demo site image are part of the [ncurses](http://www.gnu.org/software/ncurses/) package
   
 
 
