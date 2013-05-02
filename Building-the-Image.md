@@ -14,7 +14,7 @@
    and add  
    `fb0: fb@91000000 {  `  
    `		compatible = "opencores,ocfb";  `  
-   `		reg = <0x91000000 0x400000>;  `  
+   `		reg = <0x91000000 0x100>;  `  
    `		interrupts = <8>;  `  
    `	};  `  
 
