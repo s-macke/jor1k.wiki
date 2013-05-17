@@ -1,4 +1,4 @@
- * use lzma.js to shrink the downloadsize of vmlinux.bin
+ * use some sort of compressing algorithm to shrink the download size of vmlinux.bin
  * Enlarge Framebuffer to the same size of the Terminal.
  * Adding stats-screen.
  * Add scripts in the repository to create the ramdisk and drive image.
