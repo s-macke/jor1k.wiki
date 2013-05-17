@@ -1,4 +1,5 @@
- * Enlarge Framebuffer to the same size of the Terminal and add a switch button.
+ * use lzma.js to shrink the downloadsize of vmlinux.bin
+ * Enlarge Framebuffer to the same size of the Terminal.
  * Adding stats-screen.
  * Add scripts in the repository to create the ramdisk and drive image.
  * Running a C64 Emulator on the machine with the game Zork.
