@@ -9,3 +9,4 @@ Download the content from the repository and open index.html in your browser. Cu
  * Safari 5
  * Internet Explorer 10 (fun fact: it has the best simulation speed of all browsers)
 
+Note that some browsers do not allow the loading of local files. In this case you have to disable this security features or run the site on a server.
