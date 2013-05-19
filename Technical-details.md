@@ -23,6 +23,9 @@
 ### Big vs. Little Endian
 The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory accesses are treated in a special way.
 
+### Web workers
+Most part of the code is running in its own thread by using the web worker API. Message passing is used to communicate between the worker and the graphical user interface related objects.
+
 ### Transform between unsigned and signed integers
 Javascript normally does have predefined types. To cast to unsigned and signed values one can use the `(number >>> 0)` and `(number >> 0)` modifier, which does only change the type of "number".
 
