@@ -1,5 +1,4 @@
  * Use some sort of compressing algorithm to shrink the download size of vmlinux.bin
- * Use of Web worker CPU thread
  * Enlarge Framebuffer to the same size of the Terminal.
  * Adding stats-screen.
  * Add scripts in the repository to create the ramdisk and drive image.
