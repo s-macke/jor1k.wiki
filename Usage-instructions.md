@@ -8,4 +8,5 @@ Download the content from the repository and open index.html in your browser. Cu
  * Safari: unknown
  * Internet Explorer 10 
  * Opera 12: not working and no error message
+
 Note that some browsers do not allow the loading of local files. In this case you have to disable this security features or run the site on a server.
