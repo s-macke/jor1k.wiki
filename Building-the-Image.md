@@ -12,7 +12,7 @@ To add framebuffer support in the Linux `.config` file, type `make menuconfig` a
 
 Now, change the file 'ordb2a.dts' in `arch/openrisc/boot/dts/`: Substitute the 'bootargs' line with
 
-    bootargs = "console=uart,mmio,0x90000000,115200 video=ocfb:mode_option=320x240-32";
+    bootargs = "console=uart,mmio,0x90000000,115200 video=ocfb:mode_option=640x400-32";
 
 and add
 
