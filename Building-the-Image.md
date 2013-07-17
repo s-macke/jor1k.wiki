@@ -32,6 +32,13 @@ You can type `make` and it will build the kernel together with an initramfs cont
 * `vmlinux`. This image is usable in `or1ksim` using `sim -f arch/openrisc/or1ksim.cfg vmlinux`.
 * `vmlinux.bin`: `jor1k` needs this image.
 
-  
+The complex way
+---
+Take a look at https://github.com/s-macke/jor1k-toolchain-builder
+
+For further information about the toolchain: http://opencores.org/or1k/Main_Page
+
+
+
 
 
