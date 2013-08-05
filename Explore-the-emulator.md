@@ -58,6 +58,11 @@ By executing `bc -l` you can open a calculator.
     2^1000     # to calculate a big power or
     4*a(1)     # to calculate Pi.
 
+## Play Monkey Island
+
+Yes by accessing this website you have downloaded the LucasArts adventure Monkey Island. But don't worry it is just the demo.
+You can run it by using the command `scummvm` and then pressing start.
+Unfortunately the demo is very slow. You have to wait a while until you can play. The speed of this game depends on your browser (Firefox is the fastest) and your CPU processing power.
 
 ## Destroy the system
 
