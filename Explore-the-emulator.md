@@ -23,11 +23,23 @@ First try to find out the details about the framebuffer by the software `fbset`.
 
     # dd if=/dev/urandom of=/dev/fb0
 
+There are some demos available  from the directfb package. Try
+
+  * `df_neo`
+  * `df_andi`
+  * `df_texture`
+  * `df_matrix`
+  * `df_knuckles`
+  * `df_window`  (you should check the touchscreen support)
+  * `df_dok`  (This is some sort of benchmark but. Don't trust the result as the timer is no synchronized 
+with a real clock.)
+
+Close the programs by pressing `CTRL+c`
+
 ## Terminal Demos
 
 Enter `worm`, `rain`, `xmas` or `firework`
 Close the programs by pressing `CTRL+c`
-
 
 ## Play games
 
