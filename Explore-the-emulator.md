@@ -60,9 +60,14 @@ By executing `bc -l` you can open a calculator.
 
 ## Play Monkey Island
 
-Yes by accessing this website you have downloaded the LucasArts adventure Monkey Island. But don't worry it is just the demo.
+Yes, by accessing this website you have downloaded the LucasArts adventure Monkey Island. But don't worry it is just the demo.
 You can run it by using the command `scummvm` and then pressing start.
 Unfortunately the demo is very slow. You have to wait a while until you can play. The speed of this game depends on your browser (Firefox is the fastest) and your CPU processing power.
+
+## Hard Disk support
+
+The demo supports a 8MB hard drive image plugged in as an ATA device. To access it you have to build a filesystem on the device. `mkfs.ext2 /dev/sda`. Mount the drive by typing the command `mount /dev/sda /mnt`
+
 
 ## Destroy the system
 
