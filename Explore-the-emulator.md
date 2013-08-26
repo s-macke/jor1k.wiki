@@ -62,7 +62,7 @@ By executing `bc -l` you can open a calculator.
 
 Yes, by accessing the demo website you have downloaded the LucasArts adventure Monkey Island. But don't worry it is just the demo.
 You can run it by using the command `scummvm` and then pressing start.
-Unfortunately the demo is very slow. You have to wait a while until you can play. The speed of this game depends on your browser (Firefox is the fastest) and your CPU processing power.
+Unfortunately the demo is very slow. You have to wait a while until you can play. The speed of this game depends on your browser and your CPU processing power.
 
 ## Hard Disk support
 
