@@ -30,13 +30,14 @@ There are some demos available  from the directfb package. Try
   * `df_texture`
   * `df_matrix`
   * `df_knuckles`
-  * `df_window`  (you should check the touchscreen support)
+  * `ts_test`  (you should check the touchscreen support)
+  * `df_window`  
   * `df_dok`  (This is some sort of benchmark but. Don't trust the result as the timer is no synchronized 
 with a real clock.)
 
 Close the programs by pressing `CTRL+c`
 
-The Framebuffer comes with a touchscreen. It it already calibrated. Try `ts_test`.
+
 
 ## Terminal Demos
 
