@@ -36,6 +36,8 @@ with a real clock.)
 
 Close the programs by pressing `CTRL+c`
 
+The Framebuffer comes with a touchscreen. It it already calibrated. Try `ts_test`.
+
 ## Terminal Demos
 
 Enter `worm`, `rain`, `xmas` or `firework`
