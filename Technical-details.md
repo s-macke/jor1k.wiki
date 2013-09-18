@@ -42,11 +42,10 @@ The Carry Flag and Overflow Flag are not used by the gcc compiler. So they are m
 ### Instruction MMU
 Most of the time the whole instruction fetch is done very efficiently with the command
 
-    if (!((oldpc^this.pc) & 0xFFFFE000)) {
-        oldpc = this.pc;
-        ins = uint32mem[(this.instlb^oldpc) >>> 2];
-    } else
+    if ((checkpc^this.pc) >> 11) {
     ...
+    }
+    ins = int32mem[(currenttlb ^ this.pc)];
 
 The important trick is first to check if the current page is still valid and if this is the case just to xor the program counter. This can fail if the tlb of this page is changed while being on the same page.
 
