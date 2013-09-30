@@ -67,10 +67,6 @@ Yes, by accessing the demo website you have downloaded the LucasArts adventure M
 You can run it by using the command `scummvm` and then pressing start.
 Unfortunately the demo is very slow. You have to wait a while until you can play. The speed of this game depends on your browser and your CPU processing power.
 
-## Hard Disk support
-
-The demo supports a 8MB hard drive image plugged in as an ATA device. To access it you have to build a filesystem on the device. `mkfs.ext2 /dev/sda`. Mount the drive by typing the command `mount /dev/sda /mnt`
-
 
 ## Destroy the system
 
