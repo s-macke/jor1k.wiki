@@ -58,4 +58,10 @@ the Linux kernel.
 The first time Linux booted on the emulator the web browser Chrome was the fastest (0.5-1 MIPS). After more and more optimizations were implemented Firefox was a little bit faster then Google Chrome (5 MIPS). When IE10 became compatible with my code it was the fastest (10 MIPS). After implementing the worker thread Firefox 22 got superior being 3 times faster then the other browsers (33 MIPS). For some reason this advantage got lost with Firefox 23-24 (4-9 MIPS). Instead of this Chrome managed with version 29 to get this position with 30-60 MIPS. In Firefox the asm.js version of the CPU seems to reach 30-100MIPS.
 At this moment changing one line of code in the Step() function could reduce or increase the speed by a factor of 3. The reason for these speed oscillations is the tremendous complexity of todays JIT compilers and the black box behavior of them which makes it almost impossible to code really fast code. 
 
+Tested on a Core-i7 running fbdemo:
+ * Chrome 29 with standard CPU: 45 MIPS
+ * Firefox 24 with standard CPU: 7 MIPS  (Firefox 22: 33 MIPS!)
+ * Firefox 24 with asm.js CPU: 74 MIPS
+ * Internet Explorer 10 with standard CPU: 22 MIPS
+
 [or1k specification]: http://opencores.org/or1k/Main_Page
