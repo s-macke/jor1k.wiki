@@ -3,13 +3,13 @@
 ## Hardware Specifications of Emulated hardware:
 
 * 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ([OR1K Specification][or1k specification])
-* 63 MB Ram
+* 32 MB RAM
 * UART 16550
 * ocfb Framebuffer 640x400 32bpp with LPC32xx touchscreen
-* ATA connected to a hard drive
+* ATA connected to a 30 MB hard drive
 * Opencore-keyboard controller
 * Linux Terminal Emulator
-* 7 MB image running Linux 3.11, Busybox and much more
+* Linux 3.11, Busybox and several images
     
 ### Memory Map:
 
