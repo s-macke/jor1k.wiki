@@ -5,8 +5,9 @@
 * 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ([OR1K Specification][or1k specification])
 * 63 MB Ram
 * UART 16550
-* ocfb Framebuffer 640x400 32bpp with touchscreen
+* ocfb Framebuffer 640x400 32bpp with LPC32xx touchscreen
 * ATA connected to a hard drive
+* Opencore-keyboard controller
 * Linux Terminal Emulator
 * 7 MB image running Linux 3.11, Busybox and much more
     
@@ -17,6 +18,7 @@
     0x91000000 - 0x91001000    opencore VGA/LCD 2.0 core frame buffer (320x200 32bpp)
     0x92000000 - 0x92001000    Ethernet MAC controller (not working, just for compatibility)
     0x93000000 - 0x93000100    LPC32xx touchscreen controller
+    0x94000000 - 0x94000100    Opencore keyboard controller
     0x9e000000 - 0x9e001000    ATA controller simulating a 8MB empty hard disk
 
 ## Javascript Optimizations
