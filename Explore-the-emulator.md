@@ -70,4 +70,4 @@ Unfortunately the demo is very slow. You have to wait a while until you can play
 
 ## Destroy the system
 
-Ever wanted to see what happens if you execute `rm -rf / `. Try it in the emulator. It's safe. Note that some built in bash commands are still working like `echo`, `pwd` or `set`.
+Ever wanted to see what happens if you execute `rm -rf / `? Try it in the emulator. It's safe. Note that some built in bash commands are still working like `echo`, `pwd` or `set`.
