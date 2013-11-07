@@ -1,8 +1,12 @@
+
+A comprehensive list can be found under
+http://archive.vg/blog/12-feature/114-a-big-list-of-browser-based-emulators-and-ports-of-classic-games
+
 * http://bellard.org/jslinux/
 
-* http://jsmachines.net/
-
 * https://github.com/copy/v86/
+
+* http://jsmachines.net/
 
 * http://sourceforge.net/projects/jsdosbox/
 
@@ -17,5 +21,14 @@
 * http://jsmess.textfiles.com/
 
 * http://www.hampa.ch/pce/
+
+* http://schweigi.github.io/assembler-simulator/
+
+* http://tjdetwiler.github.io/hcf/
+
+* http://elkjs.azurewebsites.net/
+
+* https://github.com/naTmeg/ScriptedAmigaEmulator
+
 
 
