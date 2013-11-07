@@ -19,7 +19,7 @@
     0x92000000 - 0x92001000    Ethernet MAC controller (not working, just for compatibility)
     0x93000000 - 0x93000100    LPC32xx touchscreen controller
     0x94000000 - 0x94000100    Opencore keyboard controller
-    0x9e000000 - 0x9e001000    ATA controller simulating a 8MB empty hard disk
+    0x9e000000 - 0x9e001000    ATA controller
 
 ## Javascript Optimizations
 
