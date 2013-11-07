@@ -15,6 +15,8 @@ http://archive.vg/blog/12-feature/114-a-big-list-of-browser-based-emulators-and-
 
 * https://github.com/ubercomp/jslm32
 
+* http://elkjs.azurewebsites.net/
+
 * https://github.com/codinguncut/jsbochs
 
 * http://jsmess.textfiles.com/
@@ -30,5 +32,4 @@ http://archive.vg/blog/12-feature/114-a-big-list-of-browser-based-emulators-and-
 * https://github.com/naTmeg/ScriptedAmigaEmulator
 
 * https://github.com/hulkholden/n64js
-
 
