@@ -1,6 +1,5 @@
 First wait until the operating system finished booting. Then press `enter`.
 
-
 ## Get information about the system
 
 To know what you are running, type the following command:
@@ -96,7 +95,7 @@ You can finish the text adventure within 15-30 minutes.
 `glxgears` is already running when the X server is started. You an start `xeyes` and `xterm` by pressing somewhere on the white background.
 
 # Image with Wayland
-There is not so much to do. There are three programs available which you can start by pressing the icons on top.
+There is not so much to do. Three programs are available which you can start by pressing the icons on top.
 
 
 
