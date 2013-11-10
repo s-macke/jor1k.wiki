@@ -75,13 +75,13 @@ Ever wanted to see what happens if you execute `rm -rf / `? Try it in the emulat
 
 
 
-# Image with the Gnu C compiler
+ Image with the Gnu C compiler
 
 ## Compile "hello world" program
 Just type
 `gcc hello.c -o hello`.
 After a few seconds, the compilation finished any can run the program vie `./hello`
-There are several text editor available like `nano`, `joe` and `vi`
+There are several text editors available like `nano`, `joe` and `vi`
 
 
 ## Compile framebuffer demo
@@ -96,7 +96,11 @@ Just type `gcc -O3 fbdemo.c -o fbdemo` to compile the fbdemo which is the same a
 `frotz 905.z5` 
 You can finish the text adventure within 15-30 minutes.
 
+# Image with X11
+`glxgears` is already running when the X server is started. You an start `xeyes` and `xterm` by pressing somewhere on the white background.
 
+# Image with Wayland
+There is not so much to do. There are three programs available which you can start by pressing the icons on top.
 
 
 
