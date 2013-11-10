@@ -31,13 +31,11 @@ There are some demos available  from the directfb package. Try
   * `df_texture`
   * `df_matrix`
   * `df_knuckles`
-  * `ts_test`  (you should check the touchscreen support)
+  * `ts_test` (you should check the touchscreen support)
   * `df_window`  
-  * `df_dok`  (This is some sort of benchmark but. Don't trust the result as the timer is no synchronized 
-with a real clock.)
+  * `df_dok`  
 
 Close the programs by pressing `CTRL+c`
-
 
 
 ## Terminal Demos
@@ -65,9 +63,7 @@ By executing `bc -l` you can open a calculator.
 ## Play Monkey Island
 
 Yes, by accessing the demo website you have downloaded the LucasArts adventure Monkey Island. But don't worry it is just the demo.
-You can run it by using the command `scummvm` and then pressing start.
-Unfortunately the demo is very slow. You have to wait a while until you can play. The speed of this game depends on your browser and your CPU processing power.
-
+You can run it by using the command `scummvm` and then pressing start. You have to wait a while until you can play. 
 
 ## Destroy the system
 
