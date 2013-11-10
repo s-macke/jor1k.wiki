@@ -1,5 +1,6 @@
 First wait until the operating system finished booting. Then press `enter`.
 
+
 ## Get information about the system
 
 To know what you are running, type the following command:
@@ -71,3 +72,39 @@ Unfortunately the demo is very slow. You have to wait a while until you can play
 ## Destroy the system
 
 Ever wanted to see what happens if you execute `rm -rf / `? Try it in the emulator. It's safe. Note that some built in bash commands are still working like `echo`, `pwd` or `set`.
+
+
+
+# Image with the Gnu C compiler
+
+## Compile "hello world" program
+Just type
+`gcc hello.c -o hello`.
+After a few seconds, the compilation finished any can run the program vie `./hello`
+There are several text editor available like `nano`, `joe` and `vi`
+
+
+## Compile framebuffer demo
+Just type `gcc -O3 fbdemo.c -o fbdemo` to compile the fbdemo which is the same as in the first image.
+
+## Compile Frotz to run a little text adventure
+`cd text_adventure`
+`cd frotz-2.43d`
+`make` (wait around 10 minutes)
+`make install`
+`cd ..`
+`frotz 905.z5` 
+You can finish the text adventure within 15-30 minutes.
+
+
+
+
+
+
+
+
+
+
+
+
+
