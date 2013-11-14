@@ -1,4 +1,3 @@
- * Support for ethernet Internet connection over the server
  * Adding stats-screen.
  * Sound
  * Add image with media player.
