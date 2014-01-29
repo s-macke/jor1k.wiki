@@ -1,5 +1,8 @@
 First wait until the operating system finished booting. Then press `enter`.
 
+***
+# Image with graphic demos
+
 ## Get information about the system
 
 To know what you are running, type the following command:
@@ -69,8 +72,10 @@ You can run it by using the command `scummvm` and then pressing start. You have 
 Ever wanted to see what happens if you execute `rm -rf / `? Try it in the emulator. It's safe. Note that some built in bash commands are still working like `echo`, `pwd` or `set`.
 
 
+***
 
- Image with the Gnu C compiler
+
+# Image with the Gnu C compiler
 
 ## Compile "hello world" program
 Just type
@@ -90,9 +95,10 @@ Just type `gcc -O3 fbdemo.c -o fbdemo` to compile the fbdemo which is the same a
 `cd ..`
 `frotz 905.z5` 
 You can finish the text adventure within 15-30 minutes.
-
+***
 # Image with X11
 `glxgears` is already running when the X server is started. You an start `xeyes` and `xterm` by pressing somewhere on the white background.
+***
 
 # Image with Wayland
 There is not so much to do. Three programs are available which you can start by pressing the icons on top.
