@@ -63,7 +63,9 @@ At this moment changing one line of code in the Step() function could reduce or 
 Tested on a Core-i7 running fbdemo:
  * Chrome 29 with standard CPU: 45 MIPS
  * Chrome 30 with asm.js CPU: 53 MIPS
- * Firefox 24 with standard CPU: 7 MIPS  (Firefox 22: 33 MIPS!)
+ * Firefox 22 with standard CPU: 33 MIPS!
+ * Firefox 24 with standard CPU: 7 MIPS
+ * Firefox 29 with standard CPU: 65 MIPS
  * Firefox 24 with asm.js CPU: 74 MIPS
  * Internet Explorer 10 with standard CPU: 22 MIPS
 
