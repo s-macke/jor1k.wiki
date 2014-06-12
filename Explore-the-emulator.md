@@ -96,6 +96,7 @@ Just type `gcc -O3 fbdemo.c -o fbdemo` to compile the fbdemo which is the same a
 `frotz 905.z5` 
 You can finish the text adventure within 15-30 minutes.
 ***
+
 # Image with X11
 `glxgears` is already running when the X server is started. You an start `xeyes` and `xterm` by pressing somewhere on the white background.
 ***
@@ -103,7 +104,24 @@ You can finish the text adventure within 15-30 minutes.
 # Image with Wayland
 There is not so much to do. Three programs are available which you can start by pressing the icons on top.
 
+***
+# Image with network tools
 
+During the boot process, you are connected to another server which gives you access to the internet.
+If you cannot retrieve an ip address restart the whole website. There seems to be a timeout for websocket connections.
+
+## Open a website via links
+Just in case you like browser. The image is equipped with a web browser.  
+
+Type `links -g news.ycombinator.com`
+or 
+`links -g www.google.com`
+
+
+## Connect to another machine via telnet
+Open the emulator in two different windows. You should retrieve two different ip addresses. You can check your ip address via the command `ifconfig`.
+Now telnet to the other computer `telnet [other ip address]`. The login name is `root` and the password is just blank.
+ 
 
 
 
