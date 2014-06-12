@@ -25,22 +25,22 @@
 ## Javascript Optimizations
 
 ### Big vs. Little Endian
-The machine is big endian machine, but the typed array from Javascript work with little endian. Most of the memory accesses are aligned 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory addresses are XORed by 3 or 2.
+The endianess of the machine is big endian, but the typed array from Javascript work with little endian. Most of the memory accesses are aligned 32 Bit. So at the beginning, after loading the image every 32-Bit word is swapped and 8 and 16 Bit memory addresses are XORed by 3 or 2.
 
 ### Web workers
 Most part of the code is running in its own thread by using the web worker API. Message passing is used to communicate between the worker and the graphical user interface related objects.
 
 ### Transform between unsigned and signed integers
-Javascript normally does have predefined types. To cast to unsigned and signed values one can use the `(number >>> 0)` and `(number >> 0)` modifier, which does only change the type of "number".
+Javascript normally does not have predefined types. To cast to unsigned and signed numbers one can use the `(number >>> 0)` and `(number >> 0)` modifier, which does only change the type of "number".
 
 ### Speed of unsigned vs. signed variables
-In Javascript every number is supposed to be a double precision floating point number. However the Javascript compiler optimize the code and try to figure out if an integer is also appropriate. Unfortunately the support of fast unsigned integers is still missing in all compilers. So they are transformed into doubles. The code is optimized to prevent as much unsigned int arithmetic as possible.
+In Javascript every number is supposed to be a double precision floating point number. However the Javascript compiler optimizes the code and try to figure out if an integer is also appropriate. Unfortunately the support of fast unsigned integers is still missing in some compilers. So they are transformed into doubles. The code is optimized to prevent as much unsigned int arithmetic as possible.
 
 ### Sign extend
-Sometimes a few number must be sign extended. This is done efficiently by the command `(number << x) >> x`, where x is an appropriate shift value. To sign extend an 8 bit value to a 32 bit value the command is `((number << 24) >> 24)`.
+Sometimes a few numbers must be sign extended. This is done efficiently by the command `(number << x) >> x`, where x is an appropriate shift value. To sign extend an signed 8 bit value to a signed 32 bit value the command is `((number << 24) >> 24)`.
 
 ### Neglecting Flags
-The Carry Flag and Overflow Flag are not used by the gcc compiler. So they are mostly ignored in this emulation. The code to support these flags can be uncommented for better compatibility but lowered speed.
+The Carry Flag and Overflow Flag are not used by the gcc compiler. So they are ignored in this emulation. The code to support these flags can be uncommented for better compatibility but lowered speed.
 
 ### Instruction MMU
 Most of the time the whole instruction fetch is done very efficiently with the command
@@ -50,16 +50,15 @@ Most of the time the whole instruction fetch is done very efficiently with the c
     }
     ins = int32mem[(currenttlb ^ this.pc)];
 
-The important trick is first to check if the current page is still valid and if this is the case just to xor the program counter. This can fail if the tlb of this page is changed while being on the same page.
+The important trick is first to check if the current page is still valid and if this is the case just to xor the program counter. The fast tlb lookup for data acccesses is implemented in a similar way. 
 
 ### Hardware TLB Refill Hack
-The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of 
-the Linux kernel.
+The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of the Linux kernel.
 
 ### Overall Speed Dependence observed by Testing Different Web Browsers
 
 The first time Linux booted on the emulator the web browser Chrome was the fastest (0.5-1 MIPS). After more and more optimizations were implemented Firefox was a little bit faster then Google Chrome (5 MIPS). When IE10 became compatible with my code it was the fastest (10 MIPS). After implementing the worker thread Firefox 22 got superior being 3 times faster then the other browsers (33 MIPS). For some reason this advantage got lost with Firefox 23-24 (4-9 MIPS). Instead of this Chrome managed with version 29 to get this position with 30-60 MIPS. In Firefox the asm.js version of the CPU seems to reach 30-100MIPS.
-At this moment changing one line of code in the Step() function could reduce or increase the speed by a factor of 3. The reason for these speed oscillations is the tremendous complexity of todays JIT compilers and the black box behavior of them which makes it almost impossible to code really fast code. 
+At this moment changing one line of code in the Step() function could reduce or increase the speed by a factor of 3. The reason for these speed oscillations is the tremendous complexity of today's JIT compilers and the black box behavior of them which makes it almost impossible to code really fast code. 
 
 Tested on a Core-i7 running fbdemo:
  * Chrome 29 with standard CPU: 45 MIPS
