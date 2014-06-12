@@ -4,10 +4,11 @@
 
 * 32-Bit OR1000 Emulator with MMU, TICK counter and PIC ([OR1K Specification][or1k specification])
 * 32 MB RAM
-* UART 16550
+* UART 16550 connected to a terminal
 * ocfb Framebuffer 640x400 32bpp with LPC32xx touchscreen
 * ATA connected to a 30 MB hard drive
 * Opencore-keyboard controller
+* Ethernet MAC controller
 * Linux Terminal Emulator
 * Linux 3.11, Busybox and several images
     
@@ -15,8 +16,8 @@
 
     0x00000000 - 0x02000000    32 MB Random Access Memory
     0x90000000 - 0x90000006    UART 16550 connected to the terminal and keyboard
-    0x91000000 - 0x91001000    opencore VGA/LCD 2.0 core frame buffer
-    0x92000000 - 0x92001000    Ethernet MAC controller (not working, just for compatibility)
+    0x91000000 - 0x91001000    Opencore VGA/LCD 2.0 core frame buffer
+    0x92000000 - 0x92001000    Ethernet MAC controller
     0x93000000 - 0x93000100    LPC32xx touchscreen controller
     0x94000000 - 0x94000100    Opencore keyboard controller
     0x9e000000 - 0x9e001000    ATA controller
