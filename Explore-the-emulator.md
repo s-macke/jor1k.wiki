@@ -69,11 +69,11 @@ You can run it by using the command `scummvm` and then pressing start. You have 
 
 ## Destroy the system
 
-Ever wanted to see what happens if you execute `rm -rf / `? Try it in the emulator. It's safe. Note that some built in bash commands are still working like `echo`, `pwd` or `set`.
+Ever wanted to see what happens if you execute `rm -rf / `? Try it in the emulator. It's safe. 
 
 ## Restore the system
 
-Hold on, that's not the end of the world. You can restore some tools like ls and cat.
+Hold on, that's not the end of the world. Some built in bash commands are still working like `echo`, `pwd` or `set`. By writing some scripts you can restore some tools like ls and cat.
 Take a look at [http://lambdaops.com/rm-rf-remains](http://lambdaops.com/rm-rf-remains)
 
 ***
