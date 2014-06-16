@@ -65,7 +65,7 @@ Tested on a Core-i7 running fbdemo:
  * Chrome 30 with asm.js CPU: 53 MIPS
  * Firefox 22 with standard CPU: 33 MIPS
  * Firefox 24-28 with standard CPU: 7 MIPS
- * Firefox 29-30 with standard CPU: 65 MIPS
+ * Firefox 29-30 with standard CPU: 67 MIPS
  * Firefox 24-30 with asm.js CPU: 74 MIPS
  * Internet Explorer 10 with standard CPU: 22 MIPS
  * Internet Explorer 11 with standard CPU: 63 MIPS
