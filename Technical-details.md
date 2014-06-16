@@ -70,7 +70,7 @@ Tested on a Core-i7 running fbdemo:
  * Firefox 29-30 with standard CPU: 67 MIPS
  * Firefox 24-30 with asm.js CPU: 74 MIPS
  * Internet Explorer 10 with standard CPU: 22 MIPS
- * Internet Explorer 11 with standard CPU: 63 MIPS
+ * Internet Explorer 11 with standard CPU: 51 MIPS
 
 The overall speed is equivalent to a Pentium 90. With asm.js it around 50% faster than a Pentium 90.
 
