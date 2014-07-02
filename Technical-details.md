@@ -57,6 +57,11 @@ The important trick is first to check if the current page is still valid and if 
 ### Hardware TLB Refill Hack
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of the Linux kernel.
 
+### Idle State of the CPU
+When the system goes idle the operating systems sends a sleep or halt signal. For this case the CPU should wait until the next interrupt occurs. We can use the setTimeout method to acccomplish this. The usual tick is set to <=10ms under Linux. Unfortunately with the overhead of the Browsers and their Javascript engine 10ms are often sufficient for a host processor usage of < 1%. Therefore Linux was compiled with a tick every 20ms.
+Usually this is not a problem as long as you don't use time critical applications like video players.
+The response of the system like typing on the keyboard is not influenced.
+
 ### Overall Speed Dependence observed by Testing Different Web Browsers
 
 The first time Linux booted on the emulator the web browser Chrome was the fastest (0.5-1 MIPS). After more and more optimizations were implemented Firefox was a little bit faster then Google Chrome (5 MIPS). When IE10 became compatible with my code it was the fastest (10 MIPS). After implementing the worker thread Firefox 22 got superior being 3 times faster then the other browsers (33 MIPS). For some reason this advantage got lost with Firefox 23-24 (4-9 MIPS). Instead of this Chrome managed with version 29 to get this position with 30-60 MIPS. In Firefox the asm.js version of the CPU seems to reach 30-100MIPS.
