@@ -58,7 +58,7 @@ The important trick is first to check if the current page is still valid and if 
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of the Linux kernel.
 
 ### Idle State of the CPU
-When the system goes idle the operating systems sends a sleep or halt signal. For this case the CPU should wait until the next interrupt occurs. We can use the setTimeout method to acccomplish this. The usual tick is set to <=10ms under Linux. Unfortunately with the overhead of the Browsers and their Javascript engine 10ms are often sufficient for a host processor usage of < 1%. Therefore Linux was compiled with a tick every 20ms.
+When the system goes idle the operating systems sends a sleep or halt signal. For this case the CPU should wait until the next interrupt occurs. We can use the setTimeout method to acccomplish this. The usual tick is set to <=10ms under Linux. Unfortunately with the overhead of the web browsers and their Javascript engine 10ms are often not sufficient for a host processor usage of < 1%. Therefore Linux was compiled with a tick every 20ms.
 Usually this is not a problem as long as you don't use time critical applications like video players.
 The response of the system like typing on the keyboard is not influenced.
 
