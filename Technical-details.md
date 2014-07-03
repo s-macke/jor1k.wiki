@@ -22,6 +22,7 @@
     0x93000000 - 0x93000100    LPC32xx touchscreen controller
     0x94000000 - 0x94000100    Opencore keyboard controller
     0x96000000 - 0x96000006    second UART 16550
+    0x97000000 - 0x97001000    dummy virtio device
     0x9e000000 - 0x9e001000    ATA controller
 
 ## Javascript Optimizations
