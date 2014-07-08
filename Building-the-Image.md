@@ -1,4 +1,32 @@
-The easiest way to build the image is by using [this Ubuntu VirtualBox image](http://opencores.org/or1k/Ubuntu_VirtualBox-image_updates_and_information).
+Chroot into a sysroot environment
+---
+The easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
+
+1. Download sysroot environment (83MB)
+
+`wget www.simulationcorner.net/jor1k-sysroot.tar.xz`
+
+2. install the binfmt packages on your system and provide the kernel the or1k binary header details.
+
+If you use Debian, try the following
+
+`sudo apt-get install binfmt-support`
+
+`sudo cp binfmt-qemu-or1k /var/lib/binfmts/qemu-or1k`
+
+`sudo /etc/init.d/binfmt-support restart`
+
+
+3. Enter the chroot environment 
+
+`sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/bash`
+
+
+
+---
+
+
+Another way to build the image is by using [this Ubuntu VirtualBox image](http://opencores.org/or1k/Ubuntu_VirtualBox-image_updates_and_information).
 First, launch the image and cd into `$HOME/soc-design/linux/`.
 The initramfs is located in `arch/openrisc/support/initramfs`, relative to the Linux folder.
 
