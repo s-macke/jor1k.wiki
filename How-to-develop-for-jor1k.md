@@ -8,9 +8,10 @@ The easiest way to develop for jor1k is to use the provided sysroot-environment 
 
 2. Extract the compressed sysroot
 
-  `tar -xvJf jor1k-sysroot.tar.xz`
-
-  `cd jor1k-sysroot`
+  ```
+  tar -xvJf jor1k-sysroot.tar.xz
+  cd jor1k-sysroot
+  ```
 
 3. copy qemu-or1k-static to sysroot/usr/bin
 
@@ -24,18 +25,24 @@ The easiest way to develop for jor1k is to use the provided sysroot-environment 
 
   If you use Debian, try the following
 
-  `sudo apt-get install binfmt-support`
-
-  `sudo cp binfmt-qemu-or1k /var/lib/binfmts/qemu-or1k`
-
-  `sudo /etc/init.d/binfmt-support restart`
+  ```
+  sudo apt-get install binfmt-support
+  sudo cp binfmt-qemu-or1k /var/lib/binfmts/qemu-or1k
+  sudo /etc/init.d/binfmt-support restart
+  ```
 
 5. Enter the chroot environment 
 
   `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/sh`
 
-
-
+6. To improve the compatibility execute the following commands before step 5
+    ```
+    cp /etc/resolv.conf sysroot/etc/
+    mount -t proc none sysroot/proc
+    mount -t sysfs none sysroot/sys
+    mount -o bind /dev sysroot/dev
+    mount -o bind /dev/pts sysroot/dev/pts
+    ```
 ---
 
 
