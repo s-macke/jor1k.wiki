@@ -18,6 +18,10 @@ The easiest way to develop for jor1k is to use the provided sysroot-environment 
 
 4. install the binfmt packages on your system and provide the kernel the or1k binary header details.
 
+`mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc`
+
+`echo ":qemu-or1k:M:0:\x7fELF\x01\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x5c:\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff:/usr/bin/qemu-or1k-static:OC" > /proc/sys/fs/binfmt_misc/register`
+
 If you use Debian, try the following
 
 `sudo apt-get install binfmt-support`
@@ -26,13 +30,6 @@ If you use Debian, try the following
 
 `sudo /etc/init.d/binfmt-support restart`
 
-For every other system
-
-`mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc`
-
-.....
-
-TODO
 
 5. Enter the chroot environment 
 
