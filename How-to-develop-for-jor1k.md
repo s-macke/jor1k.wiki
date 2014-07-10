@@ -6,7 +6,16 @@ The easiest way to develop for jor1k is to use the provided sysroot-environment 
 
 `wget www.simulationcorner.net/jor1k-sysroot.tar.xz`
 
-2. install the binfmt packages on your system and provide the kernel the or1k binary header details.
+2. Extract the compressed sysroot
+
+`tar -xvJf jor1k-sysroot.tar.xz`
+`cd jor1k-sysroot`
+
+3. copy qemu-or1k-static to /usr/bin
+
+`sudo cp qemu-or1k-static /usr/bin`
+
+4. install the binfmt packages on your system and provide the kernel the or1k binary header details.
 
 If you use Debian, try the following
 
@@ -17,7 +26,7 @@ If you use Debian, try the following
 `sudo /etc/init.d/binfmt-support restart`
 
 
-3. Enter the chroot environment 
+5. Enter the chroot environment 
 
 `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/bash`
 
