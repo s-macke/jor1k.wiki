@@ -26,6 +26,13 @@ If you use Debian, try the following
 
 `sudo /etc/init.d/binfmt-support restart`
 
+For every other system
+
+`mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc`
+
+.....
+
+TODO
 
 5. Enter the chroot environment 
 
