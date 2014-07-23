@@ -63,6 +63,11 @@ When the system goes idle the operating systems sends a sleep or halt signal. Fo
 Usually this is not a problem as long as you don't use time critical applications like video players.
 The response of the system like typing on the keyboard is not influenced.
 
+### Execute ping pong
+When a worker thread is executing some code it is no longer responsiveness to messages arriving. The worker thread must go idle to process the message queue. A setTimeOut command with 0ms does not work here.
+In order to run the cpu at full speed a message ping pong every 5-10ms is performed. The worker sends an "execute" signal to the master and the master hereupon sends it's own "execute" signal back to the worker. 
+By doing this, we keep the responsiveness while using the worker thread efficiently.
+
 ### Overall Speed Dependence observed by Testing Different Web Browsers
 
 The first time Linux booted on the emulator the web browser Chrome was the fastest (0.5-1 MIPS). After more and more optimizations were implemented Firefox was a little bit faster then Google Chrome (5 MIPS). When IE10 became compatible with my code it was the fastest (10 MIPS). After implementing the worker thread Firefox 22 got superior being 3 times faster then the other browsers (33 MIPS). For some reason this advantage got lost with Firefox 23-24 (4-9 MIPS). Instead of this Chrome managed with version 29 to get this position with 30-60 MIPS. In Firefox the asm.js version of the CPU seems to reach 30-100MIPS.
