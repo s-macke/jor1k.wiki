@@ -85,6 +85,6 @@ Tested on a Core-i7 running fbdemo:
  * Internet Explorer 10 with standard CPU: 22 MIPS
  * Internet Explorer 11 with standard CPU: 51 MIPS
 
-The overall speed is equivalent to a Pentium 90. With asm.js it is around 50% faster than a Pentium 90.
+The overall speed is equivalent to a Pentium 90. 
 
 [or1k specification]: http://opencores.org/or1k/Main_Page
