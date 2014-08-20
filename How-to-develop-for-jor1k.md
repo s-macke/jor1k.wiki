@@ -1,4 +1,6 @@
-Chroot into a sysroot environment
+**Currently the whole toolchain is changed to musl instead of uclibc. Therefore, the sysroot environment is not up to date.**
+
+## Chroot into a sysroot environment ##
 ---
 The easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
 
@@ -46,41 +48,7 @@ The easiest way to develop for jor1k is to use the provided sysroot-environment 
 ---
 
 
-Another way to build the image is by using [this Ubuntu VirtualBox image](http://opencores.org/or1k/Ubuntu_VirtualBox-image_updates_and_information).
-First, launch the image and cd into `$HOME/soc-design/linux/`.
-The initramfs is located in `arch/openrisc/support/initramfs`, relative to the Linux folder.
-
-To build the image with framebuffer support
----
-
-To add framebuffer support in the Linux `.config` file, type `make menuconfig` and activate  
-
-1. Device Drivers → Graphics Support → Support for frame buffer devices  
-1. Device Drivers → Graphics Support → OpenCores VGA/LCD core 2.0 framebuffer support  
-
-Now, change the file 'ordb2a.dts' in `arch/openrisc/boot/dts/`: Substitute the 'bootargs' line with
-
-    bootargs = "console=uart,mmio,0x90000000,115200 video=ocfb:mode_option=640x400-32";
-
-and add
-
-```text
-fb0: fb@91000000 {
-    compatible = "opencores,ocfb";
-    reg = <0x91000000 0x100>;
-    interrupts = <8>;
-};
-```
-
-Some programs contributed to the demo site image are part of the [ncurses](http://www.gnu.org/software/ncurses/) package.
-
-Building the image
----
-You can type `make` and it will build the kernel together with an initramfs containing busybox. After building, there will be two files in the `linux` folder:
-* `vmlinux`. This image is usable in `or1ksim` using `sim -f arch/openrisc/or1ksim.cfg vmlinux`.
-* `vmlinux.bin`: `jor1k` needs this image.
-
-The complex way
+## The complex way ##
 ---
 Take a look at https://github.com/s-macke/jor1k-toolchain-builder
 
