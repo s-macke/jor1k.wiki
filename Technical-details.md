@@ -8,6 +8,7 @@
 * UART 16550 not connected
 * ocfb Framebuffer 640x400 32bpp with LPC32xx touchscreen
 * ATA connected to a 30 MB hard drive
+* virtio device with support for the 9p filesystem
 * Opencore-keyboard controller
 * Ethernet MAC controller
 * Linux Terminal Emulator
@@ -22,7 +23,7 @@
     0x93000000 - 0x93000100    LPC32xx touchscreen controller
     0x94000000 - 0x94000100    Opencore keyboard controller
     0x96000000 - 0x96000006    second UART 16550
-    0x97000000 - 0x97001000    dummy virtio device
+    0x97000000 - 0x97001000    virtio device for the 9p filesystem
     0x9e000000 - 0x9e001000    ATA controller
 
 ## Javascript Optimizations
