@@ -1,0 +1,73 @@
+Please note, that compiling for such an embedded machine is never easy. You need a lot of experience and you must know the architecture very well.
+**You can send me wishes of software you would like to see in jor1k.**
+
+
+## Compile directly in jor1k ##
+
+Yes, I mean this seriously. By far, this is the easiest way. Upload your code in the /home/user folder and compile directly in jor1k. You can download your compiled code and put it into a .tar.bz2 file. jor1k has the option to load such files directly at the beginning. Take a look in the index.html file.
+If some header files are missing for you compilation in the rootfs, don't hesitate to ask. I will upload them.
+
+## Chroot into a sysroot environment ##
+---
+
+**Currently the whole toolchain is changed to musl instead of uclibc. Therefore, the sysroot environment is not up to date.**
+
+The second easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
+
+1. Download sysroot environment (83MB)
+
+  `wget www.simulationcorner.net/jor1k-sysroot.tar.xz`
+
+  for musl: `wget www.jor1k.com/packages`
+
+
+2. Extract the compressed sysroot
+
+  ```
+  tar -xvJf jor1k-sysroot.tar.xz
+  cd jor1k-sysroot
+  ```
+
+3. copy qemu-or1k-static to sysroot/usr/bin
+
+  `cp qemu-or1k-static sysroot/usr/bin`
+
+4. install the binfmt packages on your system and provide the kernel the or1k binary header details.
+
+  `mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc`
+
+  `echo ":qemu-or1k:M:0:\x7fELF\x01\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x5c:\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff:/usr/bin/qemu-or1k-static:OC" > /proc/sys/fs/binfmt_misc/register`
+
+  If you use Debian, try the following
+
+  ```
+  sudo apt-get install binfmt-support
+  sudo cp binfmt-qemu-or1k /var/lib/binfmts/qemu-or1k
+  sudo /etc/init.d/binfmt-support restart
+  ```
+
+5. Enter the chroot environment 
+
+  `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/sh`
+
+6. To improve the compatibility execute the following commands before step 5
+    ```
+    cp /etc/resolv.conf sysroot/etc/
+    mount -t proc none sysroot/proc
+    mount -t sysfs none sysroot/sys
+    mount -o bind /dev sysroot/dev
+    mount -o bind /dev/pts sysroot/dev/pts
+    ```
+---
+
+
+## The complex way ##
+---
+Take a look at https://github.com/s-macke/jor1k-toolchain-builder
+
+For further information about the toolchain: http://opencores.org/or1k/Main_Page
+
+
+
+
+
