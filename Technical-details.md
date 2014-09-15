@@ -70,8 +70,8 @@ In order to run the cpu at full speed a message ping pong every 5-10ms is perfor
 By doing this, we keep the responsiveness while using the worker thread efficiently.
 
 ### Filesystem virtio/9p
-The most advanced feature of jor1k is the filesystem which is fully implemented in Javascript. As interface the 9p/virtio implementation of Linux is used. The complete filesystem layout is loaded in the beginning in form of a xml file (https://github.com/s-macke/jor1k-sysroot). When the files are opened, they are downloaded from the repository. Compression reduces the overall loading time.
-This implementation is much faster than a NFS-filesystem or an on-demand block device implementation because of the reduced latency. In future dependencies of the different files can be implemted to further reduce the loading time (like library dependencies). Also HTTP/2.0 will reduce the loading time in future.
+The most advanced feature of jor1k is the filesystem which is fully implemented in Javascript. As interface the 9p/virtio implementation of Linux is used. The complete filesystem layout is loaded in the beginning in form of an XML file (https://github.com/s-macke/jor1k-sysroot). When the files are opened, they are downloaded from the repository. Compression reduces the overall loading time.
+This implementation is much faster than a NFS-filesystem or an on-demand block device implementation because of the reduced latency. In future dependencies of the different files can be implemented to further reduce the loading time (like library dependencies).
 
 
 
