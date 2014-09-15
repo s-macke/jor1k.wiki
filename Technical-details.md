@@ -11,7 +11,7 @@
 * virtio device with support for the 9p filesystem
 * Opencore-keyboard controller
 * Ethernet MAC controller
-* Renesas fsi audio controller
+* Renesas FSI (Fifo-attached Serial Interface) audio controller
 * Linux Terminal Emulator
 * Linux 3.11, Busybox and several images
     
