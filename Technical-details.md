@@ -6,7 +6,7 @@
 * 32 MB RAM (alterable)
 * UART 16550 connected to a terminal
 * UART 16550 not connected
-* ocfb Framebuffer 640x400 32bpp with LPC32xx touchscreen
+* ocfb Framebuffer 640x400 16bpp with LPC32xx touchscreen
 * ATA connected to a 30 MB hard drive
 * virtio device with support for the 9p filesystem
 * Opencore-keyboard controller
