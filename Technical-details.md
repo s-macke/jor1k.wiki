@@ -69,6 +69,12 @@ When a worker thread is executing some code it is no longer responsiveness to me
 In order to run the cpu at full speed a message ping pong every 5-10ms is performed. The worker sends an "execute" signal to the master and the master hereupon sends it's own "execute" signal back to the worker. 
 By doing this, we keep the responsiveness while using the worker thread efficiently.
 
+### Filesystem virtio/9p
+The most advanced feature of jor1k is the filesystem which is fully implemented in Javascript. As interface the 9p/virtio implementation of Linux is used. The complete filesystem layout is loaded in the beginning in form of a xml file (https://github.com/s-macke/jor1k-sysroot). When the files are opened, they are downloaded from the repository. Compression reduces the overall loading time.
+This implementation is much faster than a NFS-filesystem or an on-demand block device implementation because of the reduced latency. In future dependencies of the different files can be implemted to further reduce the loading time (like library dependencies). Also HTTP/2.0 will reduce the loading time in future.
+
+
+
 ### Overall Speed Dependence observed by Testing Different Web Browsers
 
 The first time Linux booted on the emulator the web browser Chrome was the fastest (0.5-1 MIPS). After more and more optimizations were implemented Firefox was a little bit faster then Google Chrome (5 MIPS). When IE10 became compatible with my code it was the fastest (10 MIPS). After implementing the worker thread Firefox 22 got superior being 3 times faster then the other browsers (33 MIPS). For some reason this advantage got lost with Firefox 23-24 (4-9 MIPS). Instead of this Chrome managed with version 29 to get this position with 30-60 MIPS. In Firefox the asm.js version of the CPU seems to reach 30-100MIPS.
