@@ -71,8 +71,8 @@ By doing this, we keep the responsiveness while using the worker thread efficien
 
 ### Filesystem virtio/9p
 The most advanced feature of jor1k is the filesystem which is fully implemented in Javascript. As interface the 9p/virtio implementation of Linux is used. The complete filesystem layout is loaded in the beginning in form of an XML file (https://github.com/s-macke/jor1k-sysroot). When the files are opened, they are downloaded from the repository. Compression reduces the overall loading time.
-This implementation is much faster than a NFS-filesystem or an on-demand block device implementation because of the reduced latency. In future dependencies of the different files can be implemented to further reduce the loading time (like library dependencies).
-
+This implementation is much faster than a NFS-filesystem or an on-demand block device implementation because of the significantly reduced overhead. In future dependencies of the different files can be implemented to further reduce the loading time (like library dependencies).
+This feature also enables us to work with the filesystem directly within Javascript, like uploading and downloading files or complete archives. 
 
 
 ### Overall Speed Dependence observed by Testing Different Web Browsers
