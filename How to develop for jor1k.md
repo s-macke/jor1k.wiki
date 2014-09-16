@@ -43,7 +43,7 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
 
   ```
   cd sysroot
-  tar -xvjf *.tar.bz2
+  for a in `ls -1 *.tar.bz2`; do tar -xvjf $a; done
   cd ..
   ```
 
