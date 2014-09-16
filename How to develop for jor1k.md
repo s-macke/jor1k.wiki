@@ -70,7 +70,7 @@ in order to develop in C the minimum requirements are the following additionals 
 
   `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/sh`
 
-6. To improve the compatibility execute the following commands before step 5
+6. To improve the compatibility execute the following commands before step 4
     ```
     cp /etc/resolv.conf sysroot/etc/
     mount -t proc none sysroot/proc
