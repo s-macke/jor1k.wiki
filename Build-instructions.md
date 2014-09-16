@@ -1,21 +1,9 @@
 # Build instructions
 
-Currently there is no need to build the sources, but in future versions they will aid in combining the sources and performing tests to prevent regressions due to optimizations and code changes.
+Currently there is no need to build the sources. Clone the repository and open index.html in the web browser.
+The extended filesystem can be found under https://github.com/s-macke/jor1k-sysroot
+In order to work, both repositories must be cloned in the same folder. Take a look in index.html for the correct URLs.
+Because of the security features of the web browsers, you should run the software from a local web server. Otherwise the program might not be allowed to load the binary files.
 
-## Dependencies
- * node.js > 0.8.0
- * npm
- * grunt >= 0.3.0
- * jshint
 
-## Installation
 
-You need to have access to a recent version of `node.js` and `npm`. Installation instructions for this can be found at [HowToNode.org - Introduction to npm](http://howtonode.org/introduction-to-npm). After you have installed these components, perform:
-
-    $ npm install
-
-from the root of the repository. This will install all necessary components as described in the `package.json`. After this you can perform the main build task using the command:
-
-    $ grunt
-
-which starts a `jshint`.
