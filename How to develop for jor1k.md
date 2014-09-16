@@ -57,13 +57,6 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
 
   `echo ":qemu-or1k:M:0:\x7fELF\x01\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x5c:\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff:/usr/bin/qemu-or1k-static:OC" > /proc/sys/fs/binfmt_misc/register`
 
-  If you use Debian, try the following
-
-  ```
-  sudo apt-get install binfmt-support
-  sudo cp binfmt-qemu-or1k /var/lib/binfmts/qemu-or1k
-  sudo /etc/init.d/binfmt-support restart
-  ```
 
 5. Enter the chroot environment 
 
