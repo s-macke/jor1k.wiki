@@ -56,9 +56,9 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
 
 4. install the binfmt packages on your system and provide the kernel the or1k binary header details.
 
-  `mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc`
+  `sudo mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc`
 
-  `echo ":qemu-or1k:M:0:\x7fELF\x01\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x5c:\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff:/usr/bin/qemu-or1k-static:OC" > /proc/sys/fs/binfmt_misc/register`
+  `sudo echo ":qemu-or1k:M:0:\x7fELF\x01\x02\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x5c:\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff:/usr/bin/qemu-or1k-static:OC" > /proc/sys/fs/binfmt_misc/register`
 
 
 5. Enter the chroot environment 
@@ -68,10 +68,10 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
 6. To improve the compatibility execute the following commands before step 5
     ```
     cp /etc/resolv.conf sysroot/etc/
-    mount -t proc none sysroot/proc
-    mount -t sysfs none sysroot/sys
-    mount -o bind /dev sysroot/dev
-    mount -o bind /dev/pts sysroot/dev/pts
+    sudo mount -t proc none sysroot/proc
+    sudo mount -t sysfs none sysroot/sys
+    sudo mount -o bind /dev sysroot/dev
+    sudo mount -o bind /dev/pts sysroot/dev/pts
     ```
 ---
 
