@@ -32,6 +32,7 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
     cd sysroot
     wget www.jor1k.com/packages/musl.tar.bz2
     wget www.jor1k.com/packages/musl-dev.tar.bz2
+    wget www.jor1k.com/packages/zlib.tar.bz2
     wget www.jor1k.com/packages/binutils.tar.bz2
     wget www.jor1k.com/packages/gcc-libs.tar.bz2
     wget www.jor1k.com/packages/gcc.tar.bz2
