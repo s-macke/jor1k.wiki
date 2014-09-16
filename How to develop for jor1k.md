@@ -29,12 +29,14 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
 
   in order to develop in C the minimum requirements are the following additionals packages:
   ```
+    cd sysroot
     wget www.jor1k.com/packages/musl.tar.bz2
     wget www.jor1k.com/packages/musl-dev.tar.bz2
     wget www.jor1k.com/packages/binutils.tar.bz2
     wget www.jor1k.com/packages/gcc-libs.tar.bz2
     wget www.jor1k.com/packages/gcc.tar.bz2
     wget www.jor1k.com/packages/make.tar.bz2
+    cd ..
   ```
 
 2. Extract the compressed sysroot
