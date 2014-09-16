@@ -27,16 +27,15 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
   cd ..
   ```
 
-in order to develop in C the minimum requirements are the following additionals packages:
-```
+  in order to develop in C the minimum requirements are the following additionals packages:
+  ```
     wget www.jor1k.com/packages/musl.tar.bz2
     wget www.jor1k.com/packages/musl-dev.tar.bz2
     wget www.jor1k.com/packages/binutils.tar.bz2
     wget www.jor1k.com/packages/gcc-libs.tar.bz2
     wget www.jor1k.com/packages/gcc.tar.bz2
     wget www.jor1k.com/packages/make.tar.bz2
-```
-
+  ```
 
 2. Extract the compressed sysroot
 
@@ -70,7 +69,7 @@ in order to develop in C the minimum requirements are the following additionals 
 
   `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/sh`
 
-6. To improve the compatibility execute the following commands before step 4
+6. To improve the compatibility execute the following commands before step 5
     ```
     cp /etc/resolv.conf sysroot/etc/
     mount -t proc none sysroot/proc
