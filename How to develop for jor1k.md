@@ -20,7 +20,6 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
   ```
   mkdir -p jor1k-sysroot
   cd jor1k-sysroot
-  mkdir -p sysroot
   wget www.jor1k.com/packages/base.tar.bz2
   wget www.jor1k.com/packages/busybox.tar.bz2
   ```
@@ -45,6 +44,7 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
 2. Extract the compressed sysroot
 
   ```
+  mkdir -p sysroot
   cd sysroot
   for a in `ls -1 ../*.tar.bz2`; do tar -xvjf $a; done
   cd ..
