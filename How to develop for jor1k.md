@@ -10,27 +10,37 @@ If some header files are missing for you compilation in the rootfs, don't hesita
 ## Chroot into a sysroot environment ##
 ---
 
-**Currently the whole toolchain is changed to musl instead of uclibc. Therefore, the sysroot environment is not up to date.**
-
 The second easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
 
 1. Download sysroot environment (83MB)
 
-  `wget www.simulationcorner.net/jor1k-sysroot.tar.xz`
+  Download the packages you want to use from `www.jor1k.com/packages`
+  The minimum requirement is base.tar.bz2 and busybox.tar.bz2
 
-  for musl: `wget www.jor1k.com/packages`
-
+  ```
+  mkdir -p jor1k-sysroot
+  cd jor1k-sysroot
+  mkdir -p sysroot
+  cd sysroot
+  wget www.jor1k.com/packages/base.tar.bz2
+  wget www.jor1k.com/packages/busybox.tar.bz2
+  cd ..
+  ```
 
 2. Extract the compressed sysroot
 
   ```
-  tar -xvJf jor1k-sysroot.tar.xz
-  cd jor1k-sysroot
+  cd sysroot
+  tar -xvjf base.tar.bz2
+  tar -xvjf busybox.tar.bz2
+  cd ..
   ```
 
-3. copy qemu-or1k-static to sysroot/usr/bin
-
-  `cp qemu-or1k-static sysroot/usr/bin`
+3. download qemu-or1k-static to sysroot/usr/bin
+   ```
+   wget http://openrisc.debian.net/qemu-or1k-static.atomic -O sysroot/usr/bin/qemu-or1k-static
+   chmod u+x sysroot/usr/bin/qemu-or1k-static
+   ```
 
 4. install the binfmt packages on your system and provide the kernel the or1k binary header details.
 
