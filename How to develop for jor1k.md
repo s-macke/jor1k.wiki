@@ -12,9 +12,9 @@ If some header files are missing for you compilation in the rootfs, don't hesita
 
 The second easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
 
-1. Download sysroot environment (83MB)
+1. Download sysroot environment
 
-  Download the packages you want to use from `www.jor1k.com/packages`
+  Download the packages you want to use from `www.jor1k.com/packages/`
   The minimum requirement is base.tar.bz2 and busybox.tar.bz2
 
   ```
