@@ -36,10 +36,18 @@ The second easiest way to develop for jor1k is to use the provided sysroot-envir
     wget www.jor1k.com/packages/binutils.tar.bz2
     wget www.jor1k.com/packages/gcc-libs.tar.bz2
     wget www.jor1k.com/packages/gcc.tar.bz2
-    wget www.jor1k.com/packages/make.tar.bz2
     cd ..
   ```
 
+  To compile the linux kernel you should add the following packages
+  ```
+    cd sysroot
+    wget www.jor1k.com/packages/make.tar.bz2
+    wget www.jor1k.com/packages/ncurses.tar.bz2
+    wget www.jor1k.com/packages/ncurses-dev.tar.bz2
+    wget www.jor1k.com/packages/bc.tar.bz2
+    cd ..
+  ```
 2. Extract the compressed sysroot
 
   ```
