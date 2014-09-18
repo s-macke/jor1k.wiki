@@ -10,7 +10,7 @@ If some header files are missing for you compilation in the rootfs, don't hesita
 ## Chroot into an emulated sysroot environment ##
 ---
 
-The second easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
+Another way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
 
 1. Download sysroot environment
 
