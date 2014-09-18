@@ -76,13 +76,16 @@ Another way to develop for jor1k is to use the provided sysroot-environment and 
     sudo mount -o bind /dev/pts sysroot/dev/pts
     ```
 ---
+## Use musl-cross to build an OpenRISC toolchain ##
 
+Take a look at https://github.com/skristiansson/musl-cross
 
-## The complex way ##
+---
+## Use the toolchain which was used to build the distribution ##
 ---
 Take a look at https://github.com/s-macke/jor1k-toolchain-builder
 
-For further information about the toolchain: http://opencores.org/or1k/Main_Page
+
 
 
 
