@@ -7,7 +7,7 @@ Please note, that compiling for such an embedded machine is never easy. You need
 Yes, I mean this seriously. By far, this is the easiest way. Upload your code in the /home/user folder and compile directly in jor1k. You can download your compiled code and put it into a .tar.bz2 file. jor1k has the option to load such files directly at the beginning. Take a look in the index.html file.
 If some header files are missing for you compilation in the rootfs, don't hesitate to ask. I will upload them.
 
-## Chroot into a sysroot environment ##
+## Chroot into an emulated sysroot environment ##
 ---
 
 The second easiest way to develop for jor1k is to use the provided sysroot-environment and using the qemu-user tools. The kernel must support the binfmt-feature and the Linux distribution should run on the x86-64 architecture.
