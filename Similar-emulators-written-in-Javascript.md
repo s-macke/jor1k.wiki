@@ -6,6 +6,8 @@ A comprehensive list can be found under
 
 * http://bellard.org/jslinux/
 * https://github.com/copy/v86/
+* http://riscv.org/angel/
+
 * http://jsmachines.net/
 * http://sourceforge.net/projects/jsdosbox/
 * https://github.com/asmblah/jemul8
