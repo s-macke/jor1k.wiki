@@ -6,27 +6,30 @@
 * 32 MB RAM (alterable)
 * UART 16550 connected to a terminal
 * UART 16550 not connected
-* ocfb Framebuffer 640x400 16bpp with LPC32xx touchscreen
-* ATA connected to a 30 MB hard drive
+* OCFB Framebuffer 640x400 16bpp with LPC32xx touchscreen
 * virtio device with support for the 9p filesystem
+* ATA connected to a 64 kB hard drive
 * Opencore-keyboard controller
 * Ethernet MAC controller
-* Renesas FSI (Fifo-attached Serial Interface) audio controller
+* Audio controller
+* Real time clock
 * Linux Terminal Emulator
-* Linux 3.11, Busybox and several images
+* Linux 3.16, Busybox and much much more
     
-### Memory Map:
+### Mapping or RAM and devices:
+    Memory                   IRQ
+    0x00000000 - 0x01F00000   -   31 MB Random Access Memory (alterable)
+    0x90000000 - 0x90000006   2   UART 16550 connected to the terminal and keyboard
+    0x91000000 - 0x91001000   8   Opencore VGA/LCD 2.0 core frame buffer
+    0x92000000 - 0x92001000   4   Ethernet MAC controller
+    0x93000000 - 0x93000100   9   LPC32xx touchscreen controller
+    0x94000000 - 0x94000100   5   Opencore keyboard controller
+    0x96000000 - 0x96000006   3   second UART 16550
+    0x97000000 - 0x97001000   6   virtio device for the 9p filesystem
+    0x98000000 - 0x98000400   7   audio controller
+    0x99000000 - 0x99001000  10   LPC32xx real time clock
+    0x9e000000 - 0x9e001000  15   ATA controller
 
-    0x00000000 - 0x01F00000    31 MB Random Access Memory
-    0x90000000 - 0x90000006    UART 16550 connected to the terminal and keyboard
-    0x91000000 - 0x91001000    Opencore VGA/LCD 2.0 core frame buffer
-    0x92000000 - 0x92001000    Ethernet MAC controller
-    0x93000000 - 0x93000100    LPC32xx touchscreen controller
-    0x94000000 - 0x94000100    Opencore keyboard controller
-    0x96000000 - 0x96000006    second UART 16550
-    0x97000000 - 0x97001000    virtio device for the 9p filesystem
-    0x98000000 - 0x98000400    audio controller
-    0x9e000000 - 0x9e001000    ATA controller
 
 ## Javascript Optimizations
 
