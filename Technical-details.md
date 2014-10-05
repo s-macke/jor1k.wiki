@@ -64,6 +64,24 @@ The important trick is first to check if the current page is still valid and if 
 ### Hardware TLB Refill Hack
 The TLB Refill is done in Javascript. Unfortunately this makes it dependent on the Linux kernel as it needs the pointer to the internal translation table of the Linux kernel.
 
+### Fastpath
+The fastest path for one instruction through the code is given by
+
+    for(;;) {
+        if (ppc == fence) {
+            ....
+        }
+        ins = int32ram[ppc >> 2];
+        ppc = ppc + 4;
+
+        switch ((ins >> 26)&0x3F) {
+            ....
+        }
+    }
+
+The idea here is that the virtual pc is computed only when needed by translating ppc (physical pc) back to the virtual pc address.
+The variable fence is used to break out of the fast path when ppc reaches a jump, the end of the current page or when the interrupt checks need to be done.
+
 ### Idle State of the CPU
 When the system goes idle the operating systems sends a sleep or halt signal. For this case the CPU should wait until the next interrupt occurs. We can use the setTimeout() method of Javascript to accomplish this. The usual tick is set to <=10ms under Linux. Unfortunately with the overhead of the web browsers and their Javascript engine 10ms are often not sufficient for a host processor usage of < 1%. Therefore the Linux kernel was compiled with a tick every 20ms (50 ticks per second).
 Usually this is not a problem as long as you don't use time critical applications like video players.
