@@ -117,14 +117,15 @@ Tested on a Core-i7 running fbdemo:
  * Firefox 31 with asm.js CPU on an Intel Xeon host CPU: 200 MIPS!
 
 
-| Browser            | core                              | benchmark | MIPS |
-|--------------------|-----------------------------------|-----------|------|
-| Firefox 32         | asm.js V2                         | fbdemo V2 | 75.5 |
-| Firefox 32         | asm.js V2 (without asm statement) | fbdemo V2 | 58.1 |
-| Chrome 37          | asm.js V2                         | fbdemo V2 | 60.7 |
-| IE 11              | asm.js V2                         | fbdemo V2 | 60.7 |
-| Safari on iPad air | asm.js V2                         | fbdemo V2 | 81.0 |
-| Samsung Galaxy S5  | asm.js V2                         | fbdemo V2 | 18.1 |
+| Browser            | run on              |core                               | benchmark | MIPS |
+|--------------------|---------------------|-----------------------------------|-----------|------|
+| Firefox 31         | Core i7             | asm.js V1                         | fbdemo V1 | 200  |
+| Firefox 32         | Core i7             | asm.js V2                         | fbdemo V2 | 75.5 |
+| Firefox 32         | Core i7             | asm.js V2 (without asm statement) | fbdemo V2 | 58.1 |
+| Chrome 37          | Core i7             | asm.js V2                         | fbdemo V2 | 60.7 |
+| IE 11              | Core i7             | asm.js V2                         | fbdemo V2 | 60.7 |
+| Safari on iPad air | Apple A7            | asm.js V2                         | fbdemo V2 | 81.0 |
+| Samsung Galaxy S5  | Exynos 5 Octa 5422  | asm.js V2                         | fbdemo V2 | 18.1 |
 
 
 The overall speed is equivalent to a Pentium 90. 
