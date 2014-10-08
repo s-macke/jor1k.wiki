@@ -103,21 +103,18 @@ This feature also enables us to work with the filesystem directly within Javascr
 The first time Linux booted on the emulator the web browser Chrome was the fastest (0.5-1 MIPS). After more and more optimizations were implemented Firefox was a little bit faster then Google Chrome (5 MIPS). When IE10 became compatible with my code it was the fastest (10 MIPS). After implementing the worker thread Firefox 22 got superior being 3 times faster then the other browsers (33 MIPS). For some reason this advantage got lost with Firefox 23-24 (4-9 MIPS). Instead of this Chrome managed with version 29 to get this position with 30-60 MIPS. In Firefox the asm.js version of the CPU seems to reach 30-100MIPS.
 At this moment changing one line of code in the Step() function could reduce or increase the speed by a factor of 3. The reason for these speed oscillations is the tremendous complexity of today's JIT compilers and the black box behavior of them which makes it almost impossible to code really fast code. 
 
-Tested on a Core-i7 running fbdemo:
- * Chrome 29 with standard CPU: 45 MIPS
- * Chrome 35 with standard CPU: 51 MIPS
- * Chrome 30-34 with asm.js CPU: 53 MIPS
- * Chrome 35 with asm.js CPU: 55 MIPS
- * Firefox 22 with standard CPU: 33 MIPS
- * Firefox 24-28 with standard CPU: 7 MIPS
- * Firefox 29-30 with standard CPU: 67 MIPS
- * Firefox 24-30 with asm.js CPU: 74 MIPS
- * Internet Explorer 10 with standard CPU: 22 MIPS
- * Internet Explorer 11 with standard CPU: 51 MIPS
-
-
 | Browser            | run on               |core                               | benchmark | MIPS |
 |--------------------|----------------------|-----------------------------------|-----------|------|
+| Chrome 29          | Core i7-2600 3.4GHz  | normal CPU                        | fbdemo V1 | 45   |
+| Chrome 35          | Core i7-2600 3.4GHz  | normal CPU                        | fbdemo V1 | 51   |
+| Chrome 30-34       | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 53   |
+| Chrome 35          | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 55   |
+| Firefox 22         | Core i7-2600 3.4GHz  | normal cpu                        | fbdemo V1 | 33   |
+| Firefox 24-28      | Core i7-2600 3.4GHz  | normal cpu                        | fbdemo V1 | 7    |
+| Firefox 29-30      | Core i7-2600 3.4GHz  | normal cpu                        | fbdemo V1 | 67   |
+| Firefox 24-30      | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 74   |
+| IE 10              | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 22   |
+| IE 11              | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 51   |
 | Firefox 31         | Intel XEON (unknown) | asm.js V1                         | fbdemo V1 | 200  |
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 75.5 |
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2 (without asm statement) | fbdemo V2 | 58.1 |
