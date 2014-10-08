@@ -120,7 +120,7 @@ At this moment changing one line of code in the Step() function could reduce or 
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2 (without asm statement) | fbdemo V2 | 58.1 |
 | Chrome 37          | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 60.7 |
 | IE 11              | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 60.7 |
-| Safari on iPad air | Apple A7-2600 3.4GHz | asm.js V2                         | fbdemo V2 | 81.0*|
+| Safari on iPad air | Apple A7             | asm.js V2                         | fbdemo V2 | 81.0*|
 | Samsung Galaxy S5  | Exynos 5 Octa 5422   | asm.js V2                         | fbdemo V2 | 18.1 |
 
 *Yes, these values are true
