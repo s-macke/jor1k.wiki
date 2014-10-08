@@ -122,6 +122,7 @@ At this moment changing one line of code in the Step() function could reduce or 
 | IE 11              | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 68.3 |
 | Safari on iPad air | Apple A7             | asm.js V2                         | fbdemo V2 | 81.0*|
 | Samsung Galaxy S5  | Exynos 5 Octa 5422   | asm.js V2                         | fbdemo V2 | 18.1 |
+| Chrome 38 64-Bit   | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 63   |
 
 *Yes, these values are true
 
