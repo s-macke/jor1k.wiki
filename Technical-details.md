@@ -116,7 +116,7 @@ At this moment changing one line of code in the Step() function could reduce or 
 | IE 10              | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 22   |
 | IE 11              | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 51   |
 | Firefox 31         | Intel XEON (unknown) | asm.js V1                         | fbdemo V1 | 200* |
-|--------------------|----------------------|-----------------------------------|-----------|------|
+| ------------------ | -------------------- | --------------------------------- | --------- | ---- |
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 75.5 |
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2 (without asm statement) | fbdemo V2 | 58.1 |
 | Chrome 37          | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 60.7 |
