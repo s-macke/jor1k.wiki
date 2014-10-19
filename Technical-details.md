@@ -115,17 +115,19 @@ At this moment changing one line of code in the Step() function could reduce or 
 | Firefox 24-30      | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 74   |
 | IE 10              | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 22   |
 | IE 11              | Core i7-2600 3.4GHz  | asm.js V1                         | fbdemo V1 | 51   |
-| Firefox 31         | Intel XEON (unknown) | asm.js V1                         | fbdemo V1 | 200* |
+| Firefox 31         | Intel XEON (Haswell) | asm.js V1                         | fbdemo V1 | 200  |
 | ------------------ | -------------------- | --------------------------------- | --------- | ---- |
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 75.5 |
 | Firefox 32         | Core i7-2600 3.4GHz  | asm.js V2 (without asm statement) | fbdemo V2 | 58.1 |
 | Chrome 37          | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 60.7 |
 | IE 11              | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 68.3 |
-| Safari on iPad air | Apple A7             | asm.js V2                         | fbdemo V2 | 81.0*|
+| Safari on iPad air | Apple A7             | asm.js V2                         | fbdemo V2 | 81.0 |
 | Samsung Galaxy S5  | Exynos 5 Octa 5422   | asm.js V2                         | fbdemo V2 | 18.1 |
 | Chrome 38 64-Bit   | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 63   |
+| Chrome 38 64-Bit   | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 63   |
+| Firefox 32 on Surface         | Core i5-4200U | asm.js V2                         | fbdemo V2 | 179 |
+| Firefox 33         | Celeron G1620 | asm.js V2                         | fbdemo V2 | 180 |
 
-*Yes, these values are true
 
 The overall speed is equivalent to a Pentium 90. 
 
