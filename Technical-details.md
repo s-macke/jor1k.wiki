@@ -28,6 +28,8 @@
     0x97000000 - 0x97001000   6   virtio device for the 9p filesystem
     0x98000000 - 0x98000400   7   audio controller
     0x99000000 - 0x99001000  10   LPC32xx real time clock
+    0x9A000000 - 0x9A001000   1   OMPIC interrupt controller
+    0x9B000000 - 0x9B001000   -   Dummy timer
     0x9e000000 - 0x9e001000  15   ATA controller
 
 
