@@ -26,3 +26,4 @@ A comprehensive list can be found under
 * https://github.com/kl7107/moxie-sim
 * https://github.com/gmarty/jsSMS
 * https://github.com/mattgodbolt/Miracle
+* https://github.com/mattgodbolt/jsbeeb
