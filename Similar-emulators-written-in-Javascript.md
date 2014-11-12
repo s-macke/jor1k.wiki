@@ -24,3 +24,4 @@ A comprehensive list can be found under
 * https://github.com/hulkholden/n64js
 * http://bbc.godbolt.org/
 * https://github.com/kl7107/moxie-sim
+* https://github.com/gmarty/jsSMS
