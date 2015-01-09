@@ -3,7 +3,7 @@ jor1k supports two terminal emulators. One, `MackeTerm` in `js/plugins/terminal-
 Using `TermJSTerm`
 ---
 
-Check out the repository in `js/plugins`. Next, apply the following patch:
+Check out [term.js](https://github.com/chjj/term.js) in `js/plugins`. Next, apply the following patch:
 
 ```diff
 diff --git a/src/term.js b/src/term.js
