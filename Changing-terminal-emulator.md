@@ -25,4 +25,6 @@ index f26617d..c061e36 100644
 ```
 Also, add `-r ./js/plugins/terminal-termjs.js:TermJSTerm` to the command line in `compile`.
 
+Now, execute `./compile`.
+
 Now, you can use the `TermJSTerm` from your HTML page by creating an empty div where the terminal should be. You have to require the `TermJSTerm` module using e.g. `var TermJSTerm = require("TermJSTerm")`. You can construct an instance using `var term = new TermJSTerm(document.getElementById("idOfMyDivElement"))`. Pass the instance to the `Jor1kGUI` constructor in place of the `MackeTerm` instance.
