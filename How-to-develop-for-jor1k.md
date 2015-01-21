@@ -65,7 +65,7 @@ Another way to develop for jor1k is to use the provided sysroot-environment and 
 
 5. Enter the chroot environment 
 
-  `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin,TERM=linux bin/sh`
+  `sudo chroot sysroot /usr/bin/qemu-or1k-static -E PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin bin/sh`
 
 6. To improve the compatibility execute the following commands before step 5
     ```
