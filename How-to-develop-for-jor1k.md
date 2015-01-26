@@ -78,7 +78,7 @@ Another way to develop for jor1k is to use the provided sysroot-environment and 
 ---
 ## Use musl-cross to build an OpenRISC toolchain ##
 
-Take a look at https://github.com/skristiansson/musl-cross
+Follow the building description of the musl toolchain at http://opencores.org/or1k/OpenRISC_GNU_tool_chain
 
 ---
 ## Use the toolchain which was used to build the distribution ##
