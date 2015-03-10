@@ -130,7 +130,7 @@ At this moment changing one line of code in the Step() function could reduce or 
 | Chrome 38 64-Bit   | Core i7-2600 3.4GHz  | asm.js V2                         | fbdemo V2 | 63   |
 | Firefox 32 on Surface         | Core i5-4200U | asm.js V2                         | fbdemo V2 | 179 |
 | Firefox 33         | Celeron G1820 | asm.js V2                         | fbdemo V2 | 180 |
-| Firefox 34         | Intel XEON (Haswell) | asm.js V2                         | fbdemo V2 | 246  |
+| Firefox 36         | Intel XEON (Haswell) | asm.js V2                         | fbdemo V2 | 246  |
 
 
 The overall speed is equivalent to a Pentium 90. 
