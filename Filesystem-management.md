@@ -10,6 +10,10 @@ A fast way to merge files into the filesystem is a list of .tar.bz2 files which 
 
 
 ### Packages installed
+
+To reduce the loading time the packages are compiled with the least amount of features. The documentation as well as all files, which are not crucial for the functioning of the programs were removed. 
+
+
 ```
 DirectFB-examples
 gcc
