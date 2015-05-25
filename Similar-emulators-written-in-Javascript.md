@@ -1,13 +1,12 @@
 A comprehensive list can be found under
-* http://archive.vg/blog/12-feature/114-a-big-list-of-browser-based-emulators-and-ports-of-classic-games
 * http://www.cambus.net/emulators-written-in-javascript/
-
+* https://github.com/fcambus/jsemu
+* http://archive.vg/blog/12-feature/114-a-big-list-of-browser-based-emulators-and-ports-of-classic-games
 ***
 
 * http://bellard.org/jslinux/
 * https://github.com/copy/v86/
 * http://riscv.org/angel/
-
 * http://jsmachines.net/
 * http://sourceforge.net/projects/jsdosbox/
 * https://github.com/asmblah/jemul8
