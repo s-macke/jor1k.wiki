@@ -24,5 +24,5 @@ Following commands where used to test the speed.
 # Benchmark from Aug. 2014
 The benchmark was performed on a Core i7-2600 3.4GHz with Firefox under Windows 7
 
-![Benchmark](http://jor1k.com/images/benchmark2.png)
+![Benchmark](http://jor1k.com/images/benchmark.png)
 
