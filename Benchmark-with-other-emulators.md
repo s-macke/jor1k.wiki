@@ -1,6 +1,9 @@
-# Benchmark from Sep 2015
+# Benchmark from Sep. 2015
+
+The benchmark was performed on a Core2 Duo E8400 3.0GHz with Firefox 41.0 under Windows 10
 
 The speed comparison is performed with jslinux (http://bellard.org/jslinux/) and v86 (http://copy.sh/v24/)
+
 
 Following commands where used to test the speed.
 
@@ -12,7 +15,8 @@ Following commands where used to test the speed.
 
 
 ***
-# Benchmark from 2014
+# Benchmark from Aug. 2014
+The benchmark was performed on a Core i7-2600 3.4GHz with Firefox under Windows 7
 
 ![Benchmark](http://jor1k.com/images/benchmark2.png)
 
