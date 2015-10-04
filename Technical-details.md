@@ -31,6 +31,8 @@
     0x99000000 - 0x99001000  10   LPC32xx real time clock
     0x9A000000 - 0x9A001000   1   OMPIC interrupt controller
     0x9B000000 - 0x9B000004   -   Dummy timer
+    0x9C000000 - 0x9C001000  11   virtio device
+    0x9D000000 - 0x9D001000  12   virtio device
     0x9e000000 - 0x9e001000  15   ATA controller
 
 
