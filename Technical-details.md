@@ -35,6 +35,10 @@
     0x9D000000 - 0x9D001000  12   virtio device
     0x9e000000 - 0x9e001000  15   ATA controller
 
+## Talks about jor1k at conferences
+
+* [ORCONF 2014](http://jor1k.com/jor1k-orconf2014.pdf)
+* [ORCONF 2015](http://jor1k.com/jor1k-orconf2015.pdf)
 
 ## Javascript Optimizations
 
