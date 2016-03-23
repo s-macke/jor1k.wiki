@@ -2,6 +2,7 @@
 
 Download the content from the repository and include the "binary" submodule via 
 
+    git submodule init
     git submodule update
 
 and open index.html in your browser. Usually browsers do not allow the loading of local files. You have to disable this security features or run the site on a local server.
