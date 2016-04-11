@@ -1,4 +1,3 @@
-## Terminal Input/Output
 This page aims to provide a detailed overview of how typed characters are received, processed, and displayed on the terminal.
 
 For other details of how jor1k works, check out the [Technical details Wiki page](https://github.com/s-macke/jor1k/wiki/Technical-details).
