@@ -39,6 +39,7 @@
 
 * [ORCONF 2014](http://jor1k.com/jor1k-orconf2014.pdf)
 * [ORCONF 2015](http://jor1k.com/jor1k-orconf2015.pdf)
+* [QAWare 2017](http://jor1k.com/jor1k-QAWare2016.pdf)
 
 ## Javascript Optimizations
 
