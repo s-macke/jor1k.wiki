@@ -1,3 +1,5 @@
+# Dynamic recompilation
+
 No doubt, writing a fast emulator for the Web Browsers is hard. You have to deal with a lot of technologies and none of them is naturally suitable for this job. That jor1k manages over 100 MIPS is an elaborate task. And jor1k is still based on ordinary machine code interpretation. 
 
 To speed up even more you have to take a look at other emulators such as [QEMU](http://www.qemu.org/) which is probably the most advanced and versatile emulator out there. It beats jor1k by one or two orders of magnitude. 
@@ -43,6 +45,22 @@ Javascript and WebAssembly doesn't support it naturally. However, like in point 
 
 ### 6. ✔ Code unloading capabilities. Garbage collection.
 This is automatically done via the JavaScript engine. Just remove all links to an object.
+
+### 7. ?✔? Patch already compiled modules
+This is not supported. You have to recompile everything. But you can use tables with function pointers, which points to small code chunks.
+
+# The first naive attempt
+
+So it looks like, at least in theory dynamic recompilation can be used in the browser as well. And actually, I tried it, and the commit can be found [here](https://github.com/s-macke/jor1k/commit/5245fe71ae62ed1d2dca3b66c8ddd8f743df2360). It is completely based on JavaScript, because WebAssembly was not available at that time.
+
+The results were devastating:
+
+* Because of the way modern CPUs work you should only compile very small code pieces (from jump to jump). But to provide the compilers ten thousands of code chunks a second (obviously as JavaScript strings) simply does not work. I have never seen browsers crashing so fast than with my code.
+* The code was more than ten times slower than without dynamic recompilation. The JavaScript engine was compiling all the time and I had to additionally manage the more complex state of the machine (tables of functions, heuristics, dirty pages). The CPU was mainly busy by doing function calls (see number 7 above). The technique asm.js was even worse, because the calls run through a Foreign Function Interface (FFI). The overhead is just so gigantic.
+
+With these issues in my mind I gave up for more than two years.
+
+# The second less naive attempt
 
 
 
