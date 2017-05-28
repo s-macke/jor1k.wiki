@@ -84,7 +84,7 @@ TODO
 ### Add recompiler ###
 TODO
 
-[Recompiled asm.js code](https://gist.github.com/s-macke/0d79d2ba78a022269cb7859a44174015)
+[ELF executable recompiled to asm.js code](https://gist.github.com/s-macke/0d79d2ba78a022269cb7859a44174015)
 
 # Demonstration
 
