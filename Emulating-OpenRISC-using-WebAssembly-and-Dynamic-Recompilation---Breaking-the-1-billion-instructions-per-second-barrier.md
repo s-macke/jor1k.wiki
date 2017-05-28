@@ -1,11 +1,11 @@
 # Dynamic recompilation
 
-No doubt, writing a fast emulator for the Web Browsers is hard. You have to deal with a lot of technologies and none of them is naturally suitable for this job. That jor1k manages over 100 MIPS is an elaborate task. And jor1k is still based on ordinary machine code interpretation. 
+No doubt, writing a fast emulator for the Web Browsers is hard. You have to deal with a lot of web technologies and none of them is naturally suited for this job. Nevertheless jor1k manages over 100 million instruction per seconds (MIPS) utilizing asm.js. But jor1k is still based on ordinary machine code interpretation. 
 
-To speed up even more you have to take a look at other emulators such as [QEMU](http://www.qemu.org/) which is probably the most advanced and versatile emulator out there. It beats jor1k by one or two orders of magnitude. 
-The technique behind QEMU is called just in time (JIT) recompilation or dynamic recompilation of the machine code. It translates the machine code of one machine to another machine. To do this, it has to work on very low level and obviously, it can't run in the browser.
+To speed up even more you have to take a look at other emulators such as [QEMU](http://www.qemu.org/) which is probably the most advanced and versatile emulator out there. It beats jor1k by one or two orders of magnitude in terms of speed. 
+The technique behind QEMU is called just in time (JIT) recompilation or dynamic recompilation. It translates the machine code of one machine to another machine reducing almost all overhead. To accomplish this, it has to work on very low level and obviously, it can't run in the browser.
 
-what do you need to use the same technology in the browser?
+But what do you need to use the same technology in the browser?
 
 ### 1. ✔ Produce and run new code during run time.
 This can already be done in JavaScript via [eval](https://www.w3schools.com/jsref/jsref_eval.asp)
@@ -85,7 +85,15 @@ TODO
 TODO
 
 
+# Demonstration
 
+At the moment only one program is supported.
+
+| Interpreted core | Recompiled core |
+|------------------|-----------------|
+| link: [Interpreted](http://s-macke.github.io/jor1k/demos/main.html?&cpu=asm) | link: [Dynamic](http://s-macke.github.io/jor1k/demos/main.html?&cpu=dynamic)
+| start by typing `fbdemo` | start by typing `recompile /usr/bin/fbdemo`|
+| ![asm.js core](http://jor1k.com/images/dynamic/asmjs.png) | ![recompile core](http://jor1k.com/images/dynamic/recompile.png) |
 
 
 
