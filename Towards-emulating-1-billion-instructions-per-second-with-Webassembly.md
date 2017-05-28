@@ -58,7 +58,7 @@ The results were devastating:
 * Because of the way modern CPUs work you should only compile very small code pieces (from jump to jump). But to provide the compilers ten thousands of code chunks a second (obviously as JavaScript strings) simply does not work. I have never seen browsers crashing so fast than with my code.
 * The code was more than ten times slower than without dynamic recompilation. The JavaScript engine was compiling all the time and I had to additionally manage the more complex state of the machine (tables of functions, heuristics, dirty pages). The CPU was mainly busy by doing function calls (see number 7 above). The technique asm.js was even worse, because the calls run through a Foreign Function Interface (FFI). The overhead is just so gigantic.
 
-With these issues in my mind I gave up for more than two years.
+With these seemingly insoluble problems I gave up for more than two years.
 
 # The second less naive attempt
 
