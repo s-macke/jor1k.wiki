@@ -49,7 +49,7 @@ This is automatically done via the JavaScript engine. Just remove all links to a
 ### 7. ?✔? Patch already compiled modules
 This is not supported. You have to recompile everything. But you can use tables with function pointers, which points to small code chunks.
 
-# The first naive attempt
+# The first naive attempt (2014)
 
 So it looks like, at least in theory dynamic recompilation can be used in the browser as well. And actually, I tried it, and the commit can be found [here](https://github.com/s-macke/jor1k/commit/5245fe71ae62ed1d2dca3b66c8ddd8f743df2360). It is completely based on JavaScript, because WebAssembly was not available at that time.
 
@@ -60,7 +60,32 @@ The results were devastating:
 
 With these seemingly insoluble problems I gave up for more than two years.
 
-# The second less naive attempt
+# The second less naive attempt (2017)
+
+Now, we have WebAssembly, a sort of byte code for the Internet to provide a better load-time-efficiency. In contrast to bare JaavaScript the code is denser and compiles faster. Unfortunately WebAssembly does not really solve the major problems I mentioned above. It is just a little bit more efficient. However it gave me new hope, that the problems might be solved in the future.
+Fortunately two years later and working on the RISC-V emulator I am more experienced with low level computing and especially Linux. I came up with an idea. 
+
+* Actually, what I want is to emulate the Linux operating system. Ignore other possible applications for now.
+* The applications in Linux run in the so called user mode, which is much much restrict, bus also easier to handle. This is also the mode, in which the most time consuming code runs. Let's concentrate on this.
+* The executable is usually not relocated in virtual memory, just the dynamic libraries.
+
+So the idea is: **Recompile the whole binary executable before it is executed**
+
+This solves the major problem. You compile only one module, e. g one function for an application.
+
+Let's run through the details ...
+
+### Patch Linux kernel ###
+TODO
+
+### Add controller program ###
+TODO
+
+### Add recompiler ###
+TODO
+
+
+
 
 
 
