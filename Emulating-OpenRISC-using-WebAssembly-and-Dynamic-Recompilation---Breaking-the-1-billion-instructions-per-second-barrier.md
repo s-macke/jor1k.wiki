@@ -26,12 +26,11 @@ while(1)  {
     switch(goto_label) {
         case 1: // label 1
             .... do something ....
-            goto_label = 2;
-            continue;
+            .... fall through ....
 
         case 2:  // label 2
             .... do something ....
-            if (condition) goto_label = 1; else goto_label = -1;
+            if (condition) goto_label = 2; else goto_label = -1;
             continue;
 
         case -1: // end execution
