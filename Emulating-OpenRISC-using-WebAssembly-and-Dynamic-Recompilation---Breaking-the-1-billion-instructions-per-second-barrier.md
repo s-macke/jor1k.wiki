@@ -54,18 +54,18 @@ So it looks like, at least in theory dynamic recompilation can be used in the br
 
 The results were devastating:
 
-* Because of the way modern CPUs work you should only compile very small code pieces (from jump to jump). But to provide the compilers ten thousands of code chunks a second (obviously as JavaScript strings) simply does not work. I have never seen browsers crashing so fast than with my code.
-* The code was more than ten times slower than without dynamic recompilation. The JavaScript engine was compiling all the time and I had to additionally manage the more complex state of the machine (tables of functions, heuristics, dirty pages). The CPU was mainly busy by doing function calls (see number 7 above). The technique asm.js was even worse, because the calls run through a Foreign Function Interface (FFI). The overhead is just so gigantic.
+* Because of the way modern CPUs work you should only compile very small code pieces (from jump to jump). But to provide the JavaScript engines ten thousands of code chunks a second (obviously as JavaScript strings) simply does not work. I have never seen browsers crashing so fast than with this code.
+* The code was more than ten times slower than without dynamic recompilation. The JavaScript engine was compiling all the time and I had to additionally manage the more complex state of the machine (tables of functions, heuristics, dirty pages). The CPU was mainly busy by doing function calls (see number 7 above). The technique asm.js was even worse, because the calls run through a Foreign Function Interface (FFI). The overhead was just so gigantic.
 
 With these seemingly insoluble problems I gave up for more than two years.
 
 # The second less naive attempt (2017)
 
-Now, we have WebAssembly, a sort of byte code for the Internet to provide a better load-time-efficiency. In contrast to bare JaavaScript the code is denser and compiles faster. Unfortunately WebAssembly does not really solve the major problems I mentioned above. It is just a little bit more efficient. However it gave me new hope, that the problems might be solved in the future.
-Fortunately two years later and working on the RISC-V emulator I am more experienced with low level computing and especially Linux. I came up with an idea. 
+Now, we have WebAssembly, a sort of byte code for the Internet to provide a better load-time-efficiency. In contrast to bare JavaScript the code is denser and compiles faster. Unfortunately WebAssembly does not really solve the major problems I mentioned above. It is just a little bit more efficient. However it gave me new hope, that the problems might be solved in the future.
+Fortunately two years later I am more experienced with low level computing and especially Linux. I came up with an idea. 
 
 * Actually, what I want is to emulate the Linux operating system. Ignore other possible applications for now.
-* The applications in Linux run in the so called user mode, which is much much restrict, bus also easier to handle. This is also the mode, in which the most time consuming code runs. Let's concentrate on this.
+* The applications in Linux run in the so called user mode, which is much much restrict, bus also easier to handle. This is also the mode, in which the most time consuming code runs. So let's concentrate on this.
 * The executable is usually not relocated in virtual memory, just the dynamic libraries.
 
 So the idea is: **Recompile the whole binary executable before it is executed**
@@ -74,16 +74,19 @@ This solves the major problem. You compile only one module, e. g one function fo
 
 Let's run through the details ...
 
+### Add recompiler ###
+The biggest part is to write the recompiler. E. g. read the ELF file and autogenerate a huge switch statement and put all the code in it. An example of such a code can be found here:
+[ELF executable recompiled to asm.js code](https://gist.github.com/s-macke/0d79d2ba78a022269cb7859a44174015)
+At the moment, it writes an asm.js file and compiles it via [Binaryien](https://github.com/WebAssembly/binaryen)
+In the future the CPU will autogenerate the WebAssembly binary directly.
+
 ### Patch Linux kernel ###
-TODO
+
+In order to work the CPU must know exactly which program it is currently executing. Under Linux the programs are distinguished by their process id (PID). This is just an integer. To send the current active PID to the CPU, you can put a one liner into the __switch_to function of Linux.
 
 ### Add controller program ###
-TODO
-
-### Add recompiler ###
-TODO
-
-[ELF executable recompiled to asm.js code](https://gist.github.com/s-macke/0d79d2ba78a022269cb7859a44174015)
+The compile task still takes a lot of time. So you maybe don't want to recompile every program. Also the CPU must know, which ELF Executable you want to start next. What you need, is a small program, which executes the program you want to recompile and sends the new pid and the file name to the CPU.
+This software is called `recompile`.
 
 # Demonstration
 
