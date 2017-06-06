@@ -34,7 +34,7 @@ while(1)  {
             continue;
 
         case -1: // end execution
-            break;
+            return;
     }
 }
 ```
