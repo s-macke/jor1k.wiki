@@ -82,10 +82,10 @@ In the future the CPU will autogenerate the WebAssembly binary directly.
 
 ### Patch Linux kernel ###
 
-In order to work the CPU must know exactly which program it is currently executing. Under Linux the programs are distinguished by their process id (PID). This is just an integer. To send the current active PID to the CPU, you can put a one liner into the __switch_to function of Linux.
+The CPU must know exactly which program it is currently executing. Under Linux the programs are distinguished by their process id (PID). This is just an integer. To tell the current active PID the CPU, you can put a one liner into the `__switch_to` function of Linux.
 
 ### Add controller program ###
-The compile task still takes a lot of time. So you maybe don't want to recompile every program. Also the CPU must know, which ELF Executable you want to start next. What you need, is a small program, which executes the program you want to recompile and sends the new pid and the file name to the CPU.
+The compile task still takes a lot of time. So maybe you don't want to recompile every program. Also the CPU must know, which ELF Executable you want to start next. What you need, is a small program, which executes the program you want to recompile and tell the new pid and the file name the CPU.
 This software is called `recompile`.
 
 # Demonstration
