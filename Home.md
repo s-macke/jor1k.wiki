@@ -8,6 +8,7 @@ jor1k is a OpenRISC 1000 emulator written in JavaScript running Linux. It runs i
  * [[Explore the emulator]]
  * [[Technical details]]
  * [[Benchmark with other emulators]]
+ * [[Breaking the 1 billion instructions per second barrier via Dynamic Recompilation and WebAssembly]]
  * [[Build instructions]]
  * [[Network support]]
  * [[How to develop for jor1k]]
