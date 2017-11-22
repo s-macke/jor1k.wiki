@@ -19,6 +19,16 @@
     function recurse(children, cd) {
         for (var i = 0; i < children.length; i ++) {
             files.push({ name: cd + "/" + children[i].name, mode: children[i].mode})
+
+            if (typeof children[i].c != "undefined") {
+                files.push({ name: cd + "/" + children[i].name + ".bz2", mode: "1"} )
+            }
+            if (typeof children[i].src != "undefined") {
+                files.push({ name: "/" + children[i].src, mode: "1"} )
+            }
+            if (typeof children[i].c != "undefined" && typeof children[i].src != "undefined") {
+                files.push({ name: "/" + children[i].src + ".bz2", mode: "1"} )
+            }
             //files
             if (typeof children[i].child == "object") {
                 recurse(children[i].child, cd + "/" + children[i].name)
@@ -28,6 +38,8 @@
     }
     recurse(file.fs, "")
 
+
+    console.log(files)
 
     var cnt = 0
     var block = false
@@ -44,7 +56,7 @@
         var file = "./fs" + files[cnt].name
         block = true
 
-        console.log("(" + cnt + "/" + files.length + ") " + file) 
+        console.log("(" + (cnt + 1) + "/" + files.length + ") " + file)
 
         if (fs.existsSync(file)) {
             console.log("allready exists "+file)
