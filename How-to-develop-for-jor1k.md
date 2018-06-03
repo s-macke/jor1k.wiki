@@ -52,7 +52,7 @@ Another way to develop for jor1k is to use the provided sysroot-environment and 
 
 3. download qemu-or1k-static to sysroot/usr/bin
    ```
-   wget http://openrisc.debian.net/qemu-or1k-static.atomic -O sysroot/usr/bin/qemu-or1k-static
+   wget https://github.com/multiarch/qemu-user-static/releases/download/v2.12.0/qemu-or1k-static -O sysroot/usr/bin/qemu-or1k-static
    chmod u+x sysroot/usr/bin/qemu-or1k-static
    ```
 
